@@ -24,6 +24,12 @@ Git LFS is a separate piece of software that allows Git to handle large files. W
 
 **Setup Steps:** [Install Git LFS](https://git-lfs.github.com/). Note that you only need to do step 1 under "Getting Started" at this point.
 
+### Dropbox
+
+We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
+
+**Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a lab member to give you access to the any Dropbox directories you will need for your project(s).
+
 ### Python
 
 We use Python to control the running of code and for many other data building and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription. 
@@ -35,12 +41,6 @@ We have developed some simple Python tools for managing the execution of code in
 **Setup Steps:** 
 1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
 2. [Install the GSLab Make library](https://github.com/gentzkow/gslab_make).
-
-### Dropbox
-
-We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
-
-**Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a lab member to give you access to the any Dropbox directories you will need for your project(s).
 
 ### LyX
 
