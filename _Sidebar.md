@@ -1,7 +1,5 @@
 [Home](https://github.com/gentzkow/ra-manual/wiki)
 
-[Project Outline](https://github.com/gentzkow/ra-manual/wiki/Project-Outline)
-
 ---
 
 ### RA Manual
