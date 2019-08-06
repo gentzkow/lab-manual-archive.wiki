@@ -1,22 +1,3 @@
-Skip to content
- 
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@gentzkow 
-7
-0 0 gentzkow/template
- Code  Issues 2  Pull requests 0  Projects 0  Wiki  Security  Insights  Settings
-Editing Issues
- 
-Issues
- 
-    
-Edit mode:  
 We organize all of our work around [Github issues](https://guides.github.com/features/issues/). This allows us to organize and track what is happening on a project, and also provides a durable, replicable record of the work for future reference.
 
 Every issue has a reporter (the person who created it) and one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
