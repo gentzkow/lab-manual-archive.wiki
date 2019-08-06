@@ -1,1 +1,1 @@
-Welcome to GSLab!
+Welcome to the GSLab RA manual!
