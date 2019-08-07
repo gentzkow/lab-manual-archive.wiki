@@ -30,7 +30,7 @@ Bad titles:
 
 The issue description should state the goals of the issue clearly. Like the title, it should usually be written in imperative mode. The description should be precise enough that a third party can judge whether the issue was completed or not. It should include enough explanation and context that someone who is not intimately familiar with the other work going on at that moment can understand it clearly -- remember that we will often be returning to these issues many months or even years later and trying to understand what was going on. If an issue relates directly to one or more other issues, this should be stated in the description with a link to the other isssue(s) (e.g., "Follow-up to #5").
 
-The same principles regarding hyperlinks, @-references, etc. in the discussion of comments below apply to issue descriptions as well.
+The same principles regarding hyperlinks, @-references, etc. in the discussion of [comments](Comments) below apply to issue descriptions as well.
 
 Good description:
 ```
