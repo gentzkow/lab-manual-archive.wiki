@@ -70,7 +70,7 @@ Any reference to a file, directory, paper, or webpage should be hyperlinked to a
 
 ## Deliverable
 
-**Golden Rule: Every issue must conclude with a reproducible deliverable**
+*Every issue must conclude with a reproducible deliverable*
 
 It is up to you (the assignee) to judge when the objectives in the task description plus any issues that have come up in the comment stream have been resolved. As a rule, you do not need to request confirmation of this from the reporter (or PIs on the project).
 
