@@ -6,7 +6,7 @@ We recommend that anyone who will be working on our projects take the time to be
 
 Github is the lynchpin of our work. We store our project repositories on Github. We use the Git version control system to organize our code and data. We use issues on Github to manage tasks and structure communication around projects. We use Github wikis (like this one!) to store supplemental information related to our projects.
 
-Anyone who is new to Git / Github should start by reading the following Github guides
+Anyone who is new to Git / Github should start by reading the following Github guides (takes about 20 minutes).
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
 * [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
 * [Mastering Issues](https://guides.github.com/features/issues/)
