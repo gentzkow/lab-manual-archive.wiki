@@ -2,8 +2,6 @@ We organize all of our work around [Github issues](https://guides.github.com/fea
 
 Every issue has a reporter (the person who created it) and one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
 
-The most important rule is that every issue must end with a reproducible deliverable. More on this **golden rule** below.
-
 ## Scope
 
 An issue is a discrete, well-defined unit of work on a project. Normally this means that an issue should not be more than a couple of weeks' worth of work, and should not be open for more than a month or two.
