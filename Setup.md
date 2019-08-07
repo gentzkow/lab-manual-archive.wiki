@@ -4,7 +4,7 @@ We recommend that anyone who will be working on our projects take the time to be
 
 ### Github & Git
 
-Github is the lynchpin of our work. We store our project repositories on Github. We use the Git version control system to organize our code and data. We use issues on Github to manage tasks and structure communication around projects. We use Github wikis to store supplemental information related to our projects.
+Github is the lynchpin of our work. We store our project repositories on Github. We use the Git version control system to organize our code and data. We use issues on Github to manage tasks and structure communication around projects. We use Github wikis (like this one!) to store supplemental information related to our projects.
 
 Anyone who is new to Git / Github should start by reading the following Github guides
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
