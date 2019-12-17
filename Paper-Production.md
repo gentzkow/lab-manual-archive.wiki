@@ -14,4 +14,4 @@ To produce a replication archive (e.g., for a journal submission), follow the ac
 
 5. Release the commit version on the replication branch, which will automatically generate a ZIP file that can be distributed.
 
-Note: If the repository uses `git-lfs`, the automatically generated ZIP will not includes any files tracked with `git-lfs`. Instead, manually zip the repository and upload it to the release.
+Note: If the repository uses `git-lfs`, the automatically generated ZIP will not include any files tracked via `git-lfs`, only pointers to those files. Instead, manually zip the repository and upload it to the release.
