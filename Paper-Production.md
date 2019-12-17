@@ -1,5 +1,11 @@
 ## BibTeX
 
+BibTex should be used according to the discretion of the PIs on the project. Regardless, the process for inline citations is as follows:
+
+1. When drafting a paper, PIs will write inline citations as normal, e.g. "Gentzkow and Shapiro (2011)."
+2. If the project is using BibTex, once a draft of the paper is complete, RAs will convert all inline citations to LyX citation fields and add a comprehensive `.bib` file.
+3. If the project is not using BibTex, RAs will instead manually add references to the back of the paper.
+
 ## Replication Archive
 
 To produce a replication archive (e.g., for a journal submission), follow the according steps:
