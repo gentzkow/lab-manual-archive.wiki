@@ -1,3 +1,22 @@
+## Scalars
+
+Scalars refer to numerical values in a LyX document that are calculated from the data. Scalars should not be hard-coded to ensure that they do not become outdated. Instead, the following process should be used to dynamically embed scalars into a LyX document.
+
+1. Using a programming language of your choice, generate a file called `scalars.tex` with the following lines of text:
+
+```
+\newcommand{\scalarmath}{value}
+\newcommand{\scalartext}{\textnormal{value}}
+```
+
+2. Go to Document -> Settings -> LaTeX Preamble and enter:
+
+```
+\input{scalars}
+```
+
+3. Return Use \scalarmath to display the value in math mode. Use \scalartext to display the value in text mode.
+
 ## BibTeX
 
 BibTex should be used according to the discretion of the PIs on the project. Regardless, the process for inline citations is as follows:
@@ -7,6 +26,7 @@ BibTex should be used according to the discretion of the PIs on the project. Reg
 3. If the project is not using BibTex, RAs will instead manually add references to the back of the paper.
 
 ## Comments
+
 Within the LyX documents, two types of comments may be used. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted. Red LaTeX comments should be used for comments for fact-checking, which never get deleted. During paper production, RAs should confirm that all yellow LyX comments have been resolved.
 
 ## Replication Archive
