@@ -16,7 +16,7 @@ The book [Pro Git](https://git-scm.com/book/en/v2/Getting-Started-About-Version-
 
 For deeper understanding, we recommend chapters 4-9 of the book [Version Control with Git](https://www.amazon.com/Version-Control-Git-collaborative-development-ebook/dp/B008Y4OR3A/ref=mt_kindle?_encoding=UTF8&me=&qid=1531951134). It provides a more detailed ground up explanation of how Git works and why. Many aspects of Git are confusing to newcomers, and understanding the underlying structure will make your work more efficient (and less frustrating!).
 
-**Setup Steps:** [Install the Github desktop client and create a Github account](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command line tools as well. Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
+**Setup Steps:** [Create a Github account and install the Git desktop / command line clients](https://help.github.com/articles/set-up-git/). When you install the desktop client, be sure to click the button to install the Git command line tools as well. Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
 
 ### Git LFS
 
