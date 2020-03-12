@@ -56,4 +56,4 @@ We use LyX as our front end LaTeX editor for most projects. Documentation is on 
 
 [Stata](https://www.stata.com/) is the other main statistical package we use. Some resources for learning Stata are the [UNC Population Center Tutorial](http://www.cpc.unc.edu/research/tools/data_analysis/statatutorial) and Christopher Baum's lecture [A Little Bit of Stata Programming Goes a Long Way](http://www.stata.com/meeting/11uk/baum.pdf).
 
-**Setup Steps:** Stata is commercial software and will be typically purchased / installed through your university.
+**Setup Steps:** Install Stata. Stata is commercial software and will be typically purchased / installed through your university.
