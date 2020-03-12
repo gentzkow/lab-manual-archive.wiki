@@ -4,7 +4,7 @@ We recommend that anyone who will be working on our projects take the time to be
 
 ### Github & Git
 
-Github is the lynchpin of our work. We store our project repositories on Github. We use the Git version control system to organize our code and data. We use issues on Github to manage tasks and structure communication around projects. We use Github wikis (like this one!) to store supplemental information related to our projects.
+We store our project repositories on Github. We use the Git version control system to organize our code and data. We use issues on Github to manage tasks and structure communication around projects. We use Github wikis (like this one!) to store supplemental information related to our projects.
 
 Anyone who is new to Git / Github should start by reading the following Github guides (takes about 20 minutes).
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
@@ -12,7 +12,7 @@ Anyone who is new to Git / Github should start by reading the following Github g
 * [Mastering Issues](https://guides.github.com/features/issues/)
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
-The book [Pro Git Second Edition](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) is the standard source of more detailed documentation. It provides a good practical reference for how to execute specific tasks. It is freely available online.
+The book [Pro Git Second Edition](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) is a standard source of more detailed documentation. It provides a good practical reference for how to execute specific tasks. It is freely available online.
 
 For deeper understanding, we strongly recommend that you read chapters 4-9 of the book [Version Control with Git, 2nd Edition](https://www.amazon.com/Version-Control-Git-collaborative-development-ebook/dp/B008Y4OR3A/ref=mt_kindle?_encoding=UTF8&me=&qid=1531951134). It provides a much more detailed ground up explanation of how Git works and why. Many aspects of Git are confusing to newcomers, and understanding the underlying structure will make your work more efficient (and less frustrating!).
 
