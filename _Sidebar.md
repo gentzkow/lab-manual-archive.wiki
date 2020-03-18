@@ -11,5 +11,12 @@
 ### Appendices
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+* Style Guides
+    - [Python](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+    - [R](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+    - [Stata](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+    - [C](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+    - [Data Visualization](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+    - [Paper Drafts](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * [Gentzkow-Shapiro Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Gentzkow-Shapiro-Lab-Notes)
 * [Allcott-Gentzkow Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Allcott-Gentzkow-Lab-Notes)
