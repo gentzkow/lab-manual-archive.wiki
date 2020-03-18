@@ -6,10 +6,10 @@
 * [Code](https://github.com/gentzkow/ra-manual/wiki/Code)
 * [Data](https://github.com/gentzkow/ra-manual/wiki/Data)
 * [Papers & Slides](https://github.com/gentzkow/ra-manual/wiki/Papers-&-Slides)
-* [Production](Production)
+* [Production](https://github.com/gentzkow/ra-manual/wiki/Production)
 ---
 ### Appendices
-* Research Clusters
-* PhD Applications
-* Gentzkow-Shapiro Lab Notes
-* Allcott-Gentzkow Lab Notes
+* [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
+* [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
+* [Gentzkow-Shapiro Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Gentzkow-Shapiro-Lab-Notes)
+* [Allcott-Gentzkow Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Allcott-Gentzkow-Lab-Notes)
