@@ -3,9 +3,9 @@
 * [Setup](https://github.com/gentzkow/ra-manual/wiki/Setup)
 * [Issues](https://github.com/gentzkow/ra-manual/wiki/Issues)
 * [Workflow](https://github.com/gentzkow/ra-manual/wiki/Workflow)
-* Data
-* Papers & Slides
-* Production
+* [Data](https://github.com/gentzkow/ra-manual/wiki/Workflow)
+* [Papers & Slides](https://github.com/gentzkow/ra-manual/wiki/Papers-&-Slides)
+* [Production](Production)
 ---
 ### Appendices
 * Other Tools
