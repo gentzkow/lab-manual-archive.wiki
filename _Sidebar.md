@@ -7,14 +7,15 @@
 * Papers & Slides
 * Production
 ---
-* Appx: Other Tools
+### Appendices
+* Other Tools
     - IT Resources
     - Research Clusters
-* Appx: Gentzkow-Shapiro
+* Gentzkow-Shapiro Lab Notes
     - Google Calendar
     - Evernote
     - PhD Applications
-* Appx: Allcott-Gentzkow
+* Allcott-Gentzkow Lab Notes
     - Meeting Notes
     - Literature Reviews
     - [Coding Principles](https://github.com/gentzkow/ra-manual/wiki/Coding-Principles)
