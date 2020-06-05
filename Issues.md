@@ -79,9 +79,6 @@ Each task should have a final deliverable containing all relevant results. The f
   - A PDF or markdown file
   - A summary in the final comment in the issue thread
 
-
-The final comment at the time a task is closed should include a clear, revision-stable pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft).
-
 The deliverable must be self-contained. It should usually begin with a concise summary of the task goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
 
 By default, we produce PDF / markdown deliverables inside the repository following the same rules we use to produce papers, slides, etc. Code and documents that are specific to the issue and that we will not want to carry forward in the repository after the issue is complete can be created in the issue [branch](https://github.com/gentzkow/ra-manual/wiki/Workflow#branch) and then deleted before merging back to master. Such files are normally placed in a separate subdirectory called `/issue/` at the top level of the repository. [Permanent links](https://help.github.com/articles/getting-permanent-links-to-files/) to deliverables in the `/issue/` subdirectory will continue to work even after the directory is deleted.
@@ -89,4 +86,10 @@ By default, we produce PDF / markdown deliverables inside the repository followi
 The deliverable must contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
 
 
+## Closing an Issue
 
+When an issue is complete, you should post a final summary comment and then close it. All closed issues must have one and only one summary comment. If changes made after the issue is closed (e.g., during peer review) require changes, you should edit the summary comment in place rather than creating a new one.
+
+The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft). 
+
+At this point you will also normally open a [pull request](https://github.com/gentzkow/ra-manual/wiki/Workflow#pull-request) to peer review the issue and merge the issue branch back to master.
