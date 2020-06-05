@@ -18,7 +18,7 @@ Every commit must have a commit message whose first line has the form `#X Descri
 
 Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
 
-Any commit to master, that is merged to master, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., make.py). 
+Any commit to master, that is merged to master, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `make.py`). 
 
 ## Pull Request
 
@@ -53,13 +53,13 @@ Once the merge is complete, you should delete the issue branch.
 
 ## Exceptions to Standard Workflow
 
-**No issue branch:** It is permissable to skip the step of creating an issue branch and commit changes directly to `master` when all of the following are true:
+**No issue branch:** It is permissible to skip the step of creating an issue branch and commit changes directly to `master` when all of the following are true:
 - The issue is small in scope and will involve no more than a few commits
 - No one else is likely to be working on the same content at the same time
-- All commits follow complete runs of `make.py`
+- All commits follow complete runs of relevant build scripts (e.g., `make.py`)
 
 Separately, for some projects / repositories we may decide to use a simplified workflow where we commit everything to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
 
-**No pull request:** It is permissable to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
+**No pull request:** It is permissible to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
 
-**No peer review:** It is permissable to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
+**No peer review:** It is permissible to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
