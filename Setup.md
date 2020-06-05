@@ -26,7 +26,7 @@ Git LFS is a separate piece of software that allows Git to handle large files. W
 
 ### Dropbox
 
-We use Dropbox to store files that are too big for Github (even with LFS), as well as archives from pre-Github projects and other kinds of files that don't have a natural home in repositories.
+We use Dropbox to store files that are too big for Github (even with LFS), files that need to be shared across multiple projects, archives from pre-Github projects, and other kinds of files that don't have a natural home in repositories.
 
 **Setup Steps:** [Install Dropbox](https://www.dropbox.com/install). Ask a lab member to give you access to the any Dropbox directories you will need for your project(s).
 
