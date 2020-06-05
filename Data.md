@@ -9,6 +9,6 @@ We store large data files and data that need to be shared across multiple projec
 ## Raw Data
 Raw data files must be stored in a special raw data directory. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox. 
 
-**Every raw data directory must have a detailed readme.txt file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
+*Every raw data directory must have a detailed `readme.txt` file* which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
 
 Raw data directories follow special rules which are detailed in our repository template here. The most important rule is that 
