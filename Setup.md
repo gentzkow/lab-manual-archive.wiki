@@ -18,7 +18,7 @@ For deeper understanding, we recommend chapters 4-9 of the book [Version Control
 
 **Setup Steps:** [Create a Github account and install the Git desktop / command line clients](https://help.github.com/articles/set-up-git/). Give your Github ID to a lab member who can give you permissions to the appropriate repositories.
 
-### Git LFS
+### Git Large File Storage (LFS)
 
 Git LFS is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause bad things to happen.
 
