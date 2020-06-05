@@ -26,20 +26,18 @@ When work on an issue is complete, the assignee should create a pull request by 
 
 The title of the pull request should be `PR for #X: original_issue_title` where `X` is the Github issue number (e.g., "PR for #123: Update appendix figures").
 
-If an issue requires [peer review](XX), the assignee should select the reviewer's from the pull request page on Github.
-
 The description / first comment of the pull request should begin with a line that says `Closes #X` where `X` is the number the Github issue number (e.g., "Closes #123"). This will close the original Github issue and create a link in that issue to the pull request. Subsequent lines of the description can be used to provide instructions (if any) to the peer reviewer.
 
 The pull request should be assigned to the assignee of the original issue.
 
 ## Peer Review
 
+If an issue requires [peer review](XX), the assignee should assign the reviewer(s) in the pull request. In this case the description / first comment of the pull request should provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
+
 Any issue that involves substantial changes to code should be peer reviewed by at least one other lab member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the issue for peer review.
 
-The pull request description should @-reference the peer reviewer and provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
-
 The job of the peer reviewer is to verify that:
-   *  The deliverable is clear, complete, and conforms to the standards [here](XXX)
+   *  The deliverable is clear, complete, and conforms to the standards [here](https://github.com/gentzkow/ra-manual/wiki/Issues#deliverable)
    *  Files committed to the repository conform to our organizational and code style rules 
    *  Empirical and theoretical results are clear and appear correct
 
