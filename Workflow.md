@@ -14,15 +14,11 @@ For complex issues, additional branches can be made off of the main issue branch
 
 All commits related to an issue should be made to the issue branch(es).
 
-Commits should normally involve changes to code in only one [module](https://github.com/gentzkow/template/wiki/Repository-Structure#modules). 
-
-Any commit that involves changes to code should happen immediately after running a directory's build script (`make.py`). If you do not wish to run all components of a directory you can comment out those components in `make.py` before running it. Exceptions to this rule can be made for minor edits that do not affect the substance of the code (e.g., editing a comment) or in cases where you wish to commit work in progress that is not ready to run; in these cases, your commit message should indicate that the build script was not run (e.g., "make.py not run on this commit"). 
-
-Commits of these types must follow complete runs of `make.py` with nothing commented out: (i) anything merged to `master`; (ii) any commit that defines a final issue deliverable; (iii) the final commit before a pull request.
-
 Every commit must have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
 
 Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
+
+Any commit to master, that is merged to master, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., make.py). 
 
 ## Pull Request
 
