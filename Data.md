@@ -7,8 +7,10 @@ We store small to medium sized data files that relate to a single project direct
 We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox).
 
 ## Raw Data
-Raw data files must be stored in a special raw data directory. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox. 
+Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox. 
 
-*Every raw data directory must have a detailed `readme.txt` file* which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
+**Every raw directory must have a detailed `readme.txt` file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
 
-Raw data directories follow special rules which are detailed in our repository template here. The most important rule is that 
+Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory.
+
+Raw directories can contain code to perform preprocessing steps necessary to produce files ready to be used downstream (e.g., file conversions, appending files together, etc.). In this case the data in its original form should be stored in an `/orig/` subdirectory and the preprocessed data should be stored in an `/output/` or `/data/` subdirectory.
