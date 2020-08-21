@@ -4,7 +4,7 @@ The main principles we follow in storing data are summarized in chapter 4 of [Co
 
 We store small to medium sized data files that relate to a single project directly in our repositories using [Git LFS](https://github.com/gentzkow/ra-manual/wiki/Setup#git-large-file-storage-lfs).
 
-We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox).
+We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox) when possible, or occasionally in other large-scale storage locations.
 
 ## Raw Data
 Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox. 
