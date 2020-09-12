@@ -16,6 +16,7 @@
     - [R](https://github.com/gentzkow/ra-manual/wiki/R)
     - [Stata](https://github.com/gentzkow/ra-manual/wiki/Stata)
     - [Data Visualization](https://github.com/gentzkow/ra-manual/wiki/Data-Visualization)
+* [Mothballing Projects](https://github.com/gentzkow/ra-manual/wiki/Mothball)
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * [Gentzkow-Shapiro Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Gentzkow-Shapiro-Lab-Notes)
 * [Allcott-Gentzkow Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Allcott-Gentzkow-Lab-Notes)
