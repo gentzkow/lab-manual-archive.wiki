@@ -26,6 +26,8 @@ In the case where a project needs the output from another repository, we recomme
 
 
 ## FAQ
-### How do I set up `rclone`
+### How do I set up `rclone`?
 On your personal machine, run the command `brew install rclone` if you do not already have it downloaded. On Sherlock, make sure that `module load rclone` is in your `./bash_profile`. In either case, configure Dropbox using [these instructions](https://rclone.org/dropbox/). Recommended names are `dropbox` and `gsbox`. 
 
+### How do I use Dropbox rewind?
+The documentation from Dropbox [here](https://help.dropbox.com/files-folders/restore-delete/rewind) is quite helpful.
