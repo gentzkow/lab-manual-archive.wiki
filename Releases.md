@@ -1,11 +1,24 @@
-For any major milestone in the life of a paper, such as a talk or a submission, we make a release in order to ensure that we have a record of the state of the project at that time. 
+A release is an export of all or part of a repository that we want to be able to access for some downstream use. Examples include:
+* Draft of a paper for posting or submission
+* Slide deck for a presentation
+* Cleaned data files to be used in other repositories or projects
+* Intermediate data files to be used in the current repository that we want to maintain in a stable and replicable state
+
+Releases should include the files we intend to use downstream as well as sufficient information to reproduce those files. That typically means recording the commit at which the released files were produced and/or the state of the full repository at that time.
+
+When the released files are PDFs of papers, talks, etc. we create releases on Github. When the released files are data or other large files we create releases on Dropbox.
 
 ## Creating a release
-### GitHub Release
-GitHub allows us to tag the most current commit as a release, and attach relevant the relevant paper and/or slides. To do this, navigate to the releases section on GitHub and choose "Draft a new release". Choose an informative title and tag. For example, a second submission to Econometrica could be titled "Econometrica second Submission October 2020" and tagged "ECMA2." Additionally, attach the relevant paper/slides as a binary file.
 
-### Data 
-Large data files that are versioned by lfs are not stored as releases. In order to easily access these, we make copies of releases that have substantial changes to these files to Dropbox using `rclone`. We save these within the `releases/` directory of the GS Lab Dropbox in a subdirectory per project, with each release being stored using the short version of its hash code--which can be cross referenced from the release on GitHub. The following code can be helpful in how to execute this in practice. Please edit it to ensure that `RCLONE_DROPBOX` is accurate to your `rclone` setup and `PROJECT_NAME` is your project's GitHub name. 
+### GitHub Release
+A release on Github consists of a tag to a specific commit, a zip archive of the repository (excluding any large files handled by LFS), and additional binary files that may be attached by hand. To create a Github release:
+* Navigate to the Github releases section in a web browser
+* Choose "Draft a new release"
+* Choose a descriptive title (e.g., "Econometrica Second Submission 10_2020") and a descriptive short tag (e.g., "Ecma2ndSubmission")
+* Attach the released files (e.g., PDF of a paper or talk) as binaries
+
+### Dropbox Release
+A release on Dropbox consists of an export of a file, directory, or entire repository. We save these within the `releases/` directory of the GS Lab Dropbox in a subdirectory per project, with each release being stored using the short version of its hash code--which can be cross referenced from the release on GitHub. Our preferred tool for creating these releases is `rclone`. The following code can be helpful in how to execute this in practice. Please edit it to ensure that `RCLONE_DROPBOX` is accurate to your `rclone` setup and `PROJECT_NAME` is your project's GitHub name. 
 ```
 	HASH_CODE=$(git rev-parse --short HEAD)
 	PROJECT_NAME=<Your project name>
