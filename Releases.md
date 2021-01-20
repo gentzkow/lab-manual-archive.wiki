@@ -24,10 +24,10 @@ A release on Dropbox consists of an export of a file, directory, or entire repos
 	PROJECT_NAME=<YOUR PROJECT NAME>
 	RCLONE_DROPBOX=dropbox
 
-	if rclone lsf dropbox:release/VirusAffect/$DATE 
+	if rclone lsf dropbox:release/$PROJECT_NAME/$DATE 
 	then
 		for letter in {b..z}; do
-	 		if rclone lsf dropbox:release/VirusAffect/$DATE"_"$letter 
+	 		if rclone lsf dropbox:release/$PROJECT_NAME/$DATE"_"$letter 
 			then
 				continue
 			else
