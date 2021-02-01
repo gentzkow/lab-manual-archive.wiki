@@ -47,6 +47,18 @@ A release on Dropbox consists of an export of a file, directory, or entire repos
 ``` 
 If you do not have `rclone` set up, check the section below for instructions.
 
+### Replication packages
+For many, but not all, releases may want to have an associated replication package that can be posted or distributed online that contains all of the necessary content to create the relevant paper and slides. These should not contain intermediate outputs or unnecessary code. This creation process can be done locally--or in a branch to allow for collaboration.
+1. Remove all files and repositories besides `code/`, `external.txt`, `input.txt`, and `make.py`. The only exception is that `paper_slides/output` should still contain the final paper and slides.
+2. Ensure that all comments within the LyX documents are removed.
+3. Delete any unused code files and remove them from the corresponding `make.py`.
+4. Ensure that there is a well-documented README of how to obtain any relevant data outside of what we have permission to share.
+5. Move the repo as it currently stands to a new repo and delete the git history by removing `.git/`. Leave `.gitignore` and `.gitattributes` within the repo.
+6. Initialize a new git history by using the command `git init`.
+7. Zip the folder.
+8. Run the entire repo using the command `python run_all.py` to ensure that it is indeed possible to create the appropriate output with this repo. If this does not run succesfully, use the zipped version of the repo to make changes since this will have the appropriate intermediate files already removed. Return to (7).
+9. Attach the zipped folder as a binary to your release.
+
 ## Using releases
 
 ### Dropbox rewind
