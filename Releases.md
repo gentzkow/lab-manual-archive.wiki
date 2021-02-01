@@ -48,7 +48,7 @@ A release on Dropbox consists of an export of a file, directory, or entire repos
 If you do not have `rclone` set up, check the section below for instructions.
 
 ### Replication packages
-For many, but not all, releases may want to have an associated replication package that can be posted or distributed online that contains all of the necessary content to create the relevant paper and slides. These should not contain intermediate outputs or unnecessary code. This creation process can be done locally--or in a branch to allow for collaboration.
+For many, but not all, releases we may want to have an associated replication package that can be posted or distributed online that contains all of the necessary content to create the relevant paper and slides. These should not contain intermediate outputs or unnecessary code. This creation process can be done locally--or in a branch to allow for collaboration.
 1. Remove all files and repositories besides `code/`, `external.txt`, `input.txt`, and `make.py`. The only exception is that `paper_slides/output` should still contain the final paper and slides.
 2. Ensure that all comments within the LyX documents are removed.
 3. Delete any unused code files and remove them from the corresponding `make.py`.
