@@ -18,30 +18,33 @@ A release on Github consists of a tag to a specific commit, a zip archive of the
 * Attach the released files (e.g., PDF of a paper or talk) as binaries
 
 ### Dropbox Release
-A release on Dropbox consists of an export of a file, directory, or entire repository. We save these within the `releases/` directory of the GS Lab Dropbox in a subdirectory per project, with each release being stored using the day the release was made's date--which can be cross-referenced from GitHub. In case there are multiple releases made in one day, this will automatically append a letter to the name to indicate this. Our preferred tool for creating these releases is `rclone`. The following code can be helpful in how to execute this in practice. Please edit it to ensure that `RCLONE_DROPBOX` is accurate to your `rclone` setup and `PROJECT_NAME` is your project's GitHub name. 
+A release on Dropbox consists of an export of a file, directory, or entire repository. We save these within the `releases/` directory of the GS Lab Dropbox in a subdirectory per project, with each release being stored using the day the release was made's date--which can be cross-referenced from GitHub. In case there are multiple releases made in one day, this will automatically append a letter to the name to indicate this. 
+
+Our preferred tool for creating these releases is `rclone`. The following code can be helpful in how to execute this in practice. Please edit it to ensure that `RCLONE_DROPBOX` is accurate to your `rclone` setup, `PROJECT_NAME` is your project's GitHub name, and `EXT_NAME` is either `full_repo` if it is the whole repository or an informative name such as `cleaned_data`. This script should be run knowing the current working directory will be be copied in full.
 ```
 	DATE=$(date +%Y_%m_%d)
 	PROJECT_NAME=<YOUR PROJECT NAME>
+        EXT_NAME=<NAME OF SUBDIRECTORY>
 	RCLONE_DROPBOX=dropbox
 
-	if rclone lsf dropbox:release/$PROJECT_NAME/$DATE 
+	if rclone lsf dropbox:release/$PROJECT_NAME/$EXT_NAME/$DATE 
 	then
 		for letter in {b..z}; do
-	 		if rclone lsf dropbox:release/$PROJECT_NAME/$DATE"_"$letter 
+	 		if rclone lsf dropbox:release/$PROJECT_NAME/$EXT_NAME/$DATE"_"$letter 
 			then
 				continue
 			else
-				echo "Copying to: release/$PROJECT_NAME/$DATE"_"$letter"
-				rclone mkdir $RCLONE_DROPBOX\:release/$PROJECT_NAME/$DATE"_"$letter
-				rclone copy --skip-links ./ $RCLONE_DROPBOX\:release/$PROJECT_NAME/$DATE"_"$letter
+				echo "Copying to: release/$PROJECT_NAME/$EXT_NAME/$DATE"_"$letter"
+				rclone mkdir $RCLONE_DROPBOX\:release/$PROJECT_NAME/$EXT_NAME/$DATE"_"$letter
+				rclone copy --skip-links ./ $RCLONE_DROPBOX\:release/$PROJECT_NAME/$EXT_NAME/$DATE"_"$letter
 				echo "Done copying"
 				break
 			fi
 		done
 	else 
-		echo "Copying to: release/$PROJECT_NAME/$DATE"
-		rclone mkdir $RCLONE_DROPBOX\:release/$PROJECT_NAME/$DATE
-		rclone copy --skip-links ./ $RCLONE_DROPBOX\:release/$PROJECT_NAME/$DATE
+		echo "Copying to: release/$PROJECT_NAME/$EXT_NAME/$DATE"
+		rclone mkdir $RCLONE_DROPBOX\:release/$PROJECT_NAME/$EXT_NAME/$DATE
+		rclone copy --skip-links ./ $RCLONE_DROPBOX\:release/$PROJECT_NAME/$EXT_NAME/$DATE
 		echo "Done copying"
 	fi
 ``` 
