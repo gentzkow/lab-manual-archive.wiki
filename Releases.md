@@ -25,8 +25,8 @@ Our preferred tool for creating these releases is `rclone`. The following code c
 	URL=$(git remote get-url origin)
 	BRANCH_NAME=$(git rev-parse --abbrev-ref HEAD)
 	HASH_CODE=$(git rev-parse HEAD)
-	[ -e release_readme.txt ] && rm release_readme.txt
-	echo "URL: $URL\nBRANCH: $BRANCH_NAME\nHASH: $HASH_CODE" >> release_readme.txt
+	[ -e release_readme.md ] && rm release_readme.md
+	echo "## URL\n$URL\n## Branch\n$BRANCH_NAME\n## Hash\n$HASH_CODE" >> release_readme.md
 
 	DATE=$(date +%Y_%m_%d)
 	PROJECT_NAME=<YOUR PROJECT NAME>
@@ -53,7 +53,7 @@ Our preferred tool for creating these releases is `rclone`. The following code c
 		rclone copy --skip-links ./ $RCLONE_DROPBOX\:release/$PROJECT_NAME/$EXT_NAME/$DATE
 		echo "Done copying"
 	fi
-	rm release_readme.txt
+	rm release_readme.md
 ``` 
 If you do not have `rclone` set up, check the section below for instructions.
 
