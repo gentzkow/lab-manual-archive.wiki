@@ -12,6 +12,7 @@
 ### Appendices
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
+* [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
 * Style Guides
     - [Python](https://github.com/gentzkow/ra-manual/wiki/Python)
     - [R](https://github.com/gentzkow/ra-manual/wiki/R)
