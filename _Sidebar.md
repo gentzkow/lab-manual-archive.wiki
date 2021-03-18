@@ -10,6 +10,7 @@
 * [Production](https://github.com/gentzkow/ra-manual/wiki/Production)
 ---
 ### Appendices
+* [IT Support](https://github.com/gentzkow/ra-manual/wiki/IT-Support)
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
 * Style Guides
