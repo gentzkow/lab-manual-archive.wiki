@@ -12,7 +12,6 @@
 ### Appendices
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
-* [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
 * Style Guides
     - [Python](https://github.com/gentzkow/ra-manual/wiki/Python)
     - [R](https://github.com/gentzkow/ra-manual/wiki/R)
@@ -21,4 +20,5 @@
 * [Mothballing Projects](https://github.com/gentzkow/ra-manual/wiki/Mothball)
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * [Gentzkow-Shapiro Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Gentzkow-Shapiro-Lab-Notes)
+    - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
 * [Allcott-Gentzkow Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Allcott-Gentzkow-Lab-Notes)
