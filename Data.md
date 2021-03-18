@@ -1,16 +1,26 @@
 The main principles we follow in storing data are summarized in chapter 4 of [Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). The key points are:
 * Store all data in tables with unique, non-missing [keys](https://en.wikipedia.org/wiki/Unique_key)
 * Keep data [normalized](https://en.wikipedia.org/wiki/Database_normalization) as far into the code pipeline as possible
+* Eliminate redundancy -- a given set of data cleaning / building steps should only be executed once
 
-We store small to medium sized data files that relate to a single project directly in our repositories using [Git LFS](https://github.com/gentzkow/ra-manual/wiki/Setup#git-large-file-storage-lfs).
-
-We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox) when possible, or occasionally in other large-scale storage locations.
 
 ## Raw Data
-Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox. 
+Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox.
 
 **Every raw directory must have a detailed `readme.md` file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
 
-Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory.
+Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory. 
+
+We aim to store enough documentation in `readme.md` and `/docs/` that if we lost access to the original data source we would have everything we need to understand the data, reference it in a paper, and make sure we are adhering to the terms of our agreements.
 
 Raw directories can contain code to perform preprocessing steps necessary to produce files ready to be used downstream (e.g., file conversions, appending files together, etc.). In this case the data in its original form should be stored in an `/orig/` subdirectory and the preprocessed data should be stored in an `/output/` or `/data/` subdirectory.
+
+## Storage
+
+We store small to medium sized data files that relate to a single project in our repositories either directly or using [Git LFS](https://github.com/gentzkow/ra-manual/wiki/Setup#git-large-file-storage-lfs).
+* Diffable files (.txt, .csv, .R, .do, etc.) that are under 5 MB can be stored directly in Git
+* Non-diffable files (binaries, such as: .pdf, .dta, .rds, etc.) and diffable files over 5 MB should be stored using Git LFS
+
+We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox) when possible, or occasionally in other large-scale storage locations.
+
+When tasks are completed, all related files should either completed (all files are clean, documented, and stored in shared locations ready for others to use them) or abandoned (all files deleted), but never left indefinitely in a half-finished state. At any given time, we should be able to wipe clean the storage on our local machines, scratch spaces, etc. with little or no substantive loss.
