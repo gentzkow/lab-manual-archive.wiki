@@ -1,4 +1,4 @@
-Style conventions we use in paper are on the style guide page [here](https://github.com/gentzkow/ra-manual/wiki/Papers).
+Style conventions we use in papers are on the style guide page [here](https://github.com/gentzkow/ra-manual/wiki/Papers).
 
 ## BibTeX
 
