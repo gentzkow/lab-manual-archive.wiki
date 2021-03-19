@@ -22,4 +22,5 @@
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * Gentzkow-Shapiro Lab Notes
     - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
-* [Allcott-Gentzkow Lab Notes](https://github.com/gentzkow/ra-manual/wiki/Allcott-Gentzkow-Lab-Notes)
+* Allcott-Gentzkow Lab Notes
+    - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
