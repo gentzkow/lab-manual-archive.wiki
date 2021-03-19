@@ -14,6 +14,7 @@
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
 * Style Guides
+    - [Papers](https://github.com/gentzkow/ra-manual/wiki/Papers)
     - [Python](https://github.com/gentzkow/ra-manual/wiki/Python)
     - [R](https://github.com/gentzkow/ra-manual/wiki/R)
     - [Stata](https://github.com/gentzkow/ra-manual/wiki/Stata)
