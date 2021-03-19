@@ -23,6 +23,7 @@
 * Gentzkow-Shapiro Lab Notes
     - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
     - [Google Calendar](https://github.com/gentzkow/ra-manual/wiki/Google-Calendar)
+    - [Evernote](https://github.com/gentzkow/ra-manual/wiki/Evernote)
 * Allcott-Gentzkow Lab Notes
     - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
     - [Autofilling Values in Papers](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values-in-Papers)
