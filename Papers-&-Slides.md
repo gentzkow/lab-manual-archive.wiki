@@ -1,3 +1,5 @@
+Style conventions we use in paper are on the style guide page [here](https://github.com/gentzkow/ra-manual/wiki/Papers).
+
 ## BibTeX
 
 BibTex should be used according to the discretion of the PIs on the project. Regardless, the process for inline citations is as follows:
