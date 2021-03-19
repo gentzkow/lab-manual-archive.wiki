@@ -93,3 +93,11 @@ When an issue is complete, you should post a final summary comment and then clos
 The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft). 
 
 At this point you will also normally open a [pull request](https://github.com/gentzkow/ra-manual/wiki/Workflow#pull-request) to peer review the issue and merge the issue branch back to master.
+
+
+##  Prioritizing work
+
+By default, peer review takes priority over all open tasks, open tasks created earlier should take priority over tasks created later. In some cases we may give explicit instructions that override these defaults. If you are ever unsure about prioritization you should ask.
+
+All such rules are just a guideline. Using your time productively takes precedent over the priority ordering of tasks.
+      
