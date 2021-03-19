@@ -6,8 +6,8 @@
 * [Code](https://github.com/gentzkow/ra-manual/wiki/Code)
 * [Data](https://github.com/gentzkow/ra-manual/wiki/Data)
 * [Papers & Slides](https://github.com/gentzkow/ra-manual/wiki/Papers-&-Slides)
-* [Releases](https://github.com/gentzkow/ra-manual/wiki/Releases)
 * [Production](https://github.com/gentzkow/ra-manual/wiki/Production)
+* [Releases](https://github.com/gentzkow/ra-manual/wiki/Releases)
 ---
 ### Appendices
 * [IT Support](https://github.com/gentzkow/ra-manual/wiki/IT-Support)
