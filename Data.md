@@ -7,7 +7,7 @@ The main principles we follow in storing data are summarized in chapter 4 of [Co
 ## Raw Data
 Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox.
 
-**Every raw directory must have a detailed `readme.md` file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
+**Every raw directory must have a detailed [`readme.md`](https://github.com/gentzkow/ra-manual/blob/master/docs/readme.md) file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
 
 Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory. 
 
