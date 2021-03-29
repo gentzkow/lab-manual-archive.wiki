@@ -7,6 +7,6 @@ Calendar syntax:
       *  MG Out
   *  Someone is giving a talk
       *  [INITIALS] Talk @ [LOCATION]
-      *  JMS Talk: TRANS @ NYU 
+      *  JMS Talk: ad-price-drivers @ NYU 
 
 Please ask before scheduling time off.
