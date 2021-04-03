@@ -29,3 +29,4 @@
 * Allcott-Gentzkow Lab Notes
     - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
     - [Autofilling Values in Papers](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values-in-Papers)
+* [JMSLab Notes](https://github.com/gslab-econ/ra-manual/wiki/JMSLab-Notes)
