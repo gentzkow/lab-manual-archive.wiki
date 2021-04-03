@@ -7,3 +7,7 @@ To use the datastore, make a juncture link from the local copy of datastore a 'd
 `mklink /J <repository location>\datastore\ <datastore location>`
 
 We typically work with an unsynced local copy of the datastore and then sync back up when we are ready to merge the issue.
+
+## Template
+
+See `JMSLab/Template` for a repository template.
