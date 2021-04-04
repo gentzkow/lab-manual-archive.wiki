@@ -11,3 +11,9 @@ We typically work with an unsynced local copy of the datastore and then sync bac
 ## Template
 
 See `JMSLab/Template` for a repository template.
+
+## PhD Applications
+
+Modifications to the procedures under [PhD Applications](https://github.com/gslab-econ/ra-manual/wiki/PhD-Applications):
+* Instead of an Evernote notebook, please share a GoogleDrive folder with me that has the information requested
+* Instead of quarterly, we'll meet each semester, treating the summer as a semester
