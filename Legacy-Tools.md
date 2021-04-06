@@ -1,4 +1,4 @@
-The previous version of the GSLab RA manual as of Feb 2021 is archived in a private repository [here](https://github.com/gslab-econ/ra-manual-archived/wiki).
+The previous version of the GSLab RA manual as of Feb 2021 is archived in a private repository [here](https://github.com/gslab-econ/ra-manual-archived/wiki). A public zip archive of the manual pages is [here](https://github.com/gslab-econ/ra-manual/files/6267152/gslab-ra-manual-archived.zip).
 
 Our current version of the lab reflects a considerable number of updates and changes to our infrastructure. Among the largest is the shift away from SVN as a version control system. This section includes brief descriptions of tools defunct as of Lab Reorg 0.5. For more complete documentation see the old RA manual from our SVN repository [here](https://www.dropbox.com/s/a9ywnr3u36nbf6z/ra_manual.pdf?dl=0).
 
