@@ -1,27 +1,30 @@
+## Overview
 
-Whenever we get ready to circulate or submit a draft of a paper, the following tasks need to be done. These will usually be allocated among the RAs with one person in charge of supervising a given task and pulling together the results in a single deliverable. Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, MG/JMS should be consulted.
+Whenever we get ready to circulate or submit a draft of a paper, the tasks below need to be done. Some general notes:
 
-Some general notes:
+ *  One person will usually be assigned to supervise production. The supervisor should:
+    * Create a "Supervise Production" issue and an associated `issueXXX_production` branch
+    * Create and assign one github issue corresponding to each production task, with one assignee serving as "task lead" on each task
+    * Create and maintain a github project board to track production
 
-  *  One or more RAs will be assigned to supervise production. It is the responsibility of the supervisor(s) to create a "Supervise Production" issue and an associated `issueXXX_production` branch. The supervisor(s) should also create and assign issues on GitHub corresponding to each production task. Within the GitHub issue for supervising production, the supervisor(s) should create and update a table to keep track of production tasks. The table should include a row for each production task that lists the GitHub Issue number, task name, task lead, other assignees, status, and priority (if necessary). 
+  *  All subsequent production tasks should branch off of the `issueXXX_production` branch and should be merged back into the `issueXXX_production` branch when completed.
+     * For tasks that have already been reviewed by multiple RAs, there is no need for a separate review of the pull request.
+     * When it can be avoided, we recommend not fully compiling production issue branches before merging back to the main production branch, so as to minimize scope for merge conflicts.
 
-  *  All subsequent production tasks should branch off of the `issueXXX_production` branch following standard GSLab procedure and should be merged back into the `issueXXX_production` branch when completed.
-
-  *  Before merging the `issueXXX_production` branch into master, at least one RA should do a quick peer-review of the diff-logs on GitHub.
+  *  Before merging the `issueXXX_production` branch into master, supervisor should:
+     * Compile the draft
+     * Open a pull request and assign the PIs as reviewers
 
   *  References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
 
-  *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to MG/JMS. If we are working on a deadline, please also e-mail MG/JMS to indicate that the deliverable is ready. Changes that MG/JMS do not need to review should be linked to via a GitHub commit link.
+ *  Deliverables (comments or PDFs) should be attached to the relevant GitHub task and sent with an @ reference to PIs.
+    * If task has multiple assignees, task lead is responsible for responsible for pulling together comments from different assignees into a single document.
+    * If deliverables may require edits, please indicate in this comment the name of the branch on which edits should be made.
+    * If there are clear typos or other errors that you are completely confident we should correct, assignees should coordinate and implement these corrections without requesting PI review.
+    * Deliverables should be clear and readable, but do not have to be "pretty."
 
-  *  When deliverables may require MG/JMS to make edits, please indicate in the GitHub issue comment the name of the branch in which these edits should be made.
-
-  *  For any task with multiple RPs and a single PDF deliverable, the task lead is responsible for pulling together comments from different RAs/RPs into a single document and can exercise discretion combining / editing comments/eliminating duplicates in the process.
-
-  *  For any task where there are clear typos or other errors to be made that you are 100 percent confident we would want to correct, the RAs should coordinate and implement these comments without asking MG/JMS for review. 
-
-  *  RAs should only spend time making the final deliverable that MG/JMS will review clear and concise. Documents circulated only among RAs should not be made "pretty."
-
-  *  An entire round of production should take no more than one week of work for 3-4 RAs. 
+  *  An entire round of production should take no more than one week of work for 3-4 RAs.
+     * Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, consult PIs.
 
 ## Task [PRESS]: Notify university communications office
  
