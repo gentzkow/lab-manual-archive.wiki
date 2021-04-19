@@ -12,8 +12,8 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
      * When it can be avoided, we recommend not fully compiling production issue branches before merging back to the main production branch, so as to minimize scope for merge conflicts.
 
   *  Before merging the `issueXXX_production` branch into master, supervisor should:
-     * Compile the draft
-     * Open a pull request and assign the PIs as reviewers
+     * Compile the branch.
+     * Open a pull request and assign the PIs as reviewers.
 
   *  References below to “the paper” apply also to the online appendix and any other document that we are planning to circulate externally, unless otherwise noted.
 
