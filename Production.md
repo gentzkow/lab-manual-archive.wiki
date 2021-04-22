@@ -39,7 +39,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | 1              | (0 - 3)                 | 1        | 
 
   * Check DUAs. If any require notification in advance of posting/journal submission, flag for PIs.
-  * May be efficient to combine with [SOURCE].
+  * May be efficient to combine with [[SOURCE]](https://github.com/gslab-econ/ra-manual/wiki/Production#task-source-check-acknowledgment-of-sources).
 
 ## Task [PRELIM]: Things to double-check in code & analysis
 
