@@ -46,7 +46,8 @@ conda activate <CONDAENVIRONMENT>
 3. Initialize your environment as required by your project (usually in a repository README or wiki).
 
 
-####**Testing**
+
+#### **Testing**
 There are two steps of testing that you should follow.
 
 1. Test your bash script before submitting a job to be sure that the environment is set up accordingly. 
@@ -63,14 +64,15 @@ Remember to remove the  `owners partition` to run your full job as you do not ha
 2. Test your full script by running it on a subset of the data. You can also interactively test out your code by running the command `sdev -m16GB`
 
 
-####**Running jobs**
+#### **Running jobs**
 After setting up your environment and testing your code you can submit a job.
 Cluster-specific guides on submitting and running jobs can be found [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/) for Sherlock.
 
 You should follow the protocol defined by the points below before submitting a job.
 
 
-####**Stanford gentzkow node**
+
+#### **Stanford gentzkow node**
 MG has purchased resources on Stanford's Sherlock 2 cluster. Jobs submitted to this partition only compete with other lab members for resources, and interactive jobs can request all available resources. The partition consists of:
 
 - A single Dell C6320 server with 20 cores, 256G of RAM, and a 200G SSD.
@@ -78,7 +80,8 @@ MG has purchased resources on Stanford's Sherlock 2 cluster. Jobs submitted to t
 You can submit all your jobs to multiple partitions. This is done by setting `#SBATCH --partition=gentzkow,hns,normal` at the beginning of your sbatch script. 
 
 
-####**Stanford Humanities and Sciences nodes**
+
+#### **Stanford Humanities and Sciences nodes**
 The Humanities and Sciences Dean's Office at Stanford has purchased Sherlock nodes for its researchers' exclusive use. These nodes belong to the hns partition. This partition consists of:
 
 - 10 CPU nodes, which have 64 GB of RAM and 16 multi-core CPUs, and
