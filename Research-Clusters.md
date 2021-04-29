@@ -21,6 +21,7 @@ On Sherlock, we should clone our directories to personal folders in `gentzkow` t
 
 
 **Installing and loading software**
+
 Upon first logging into the cluster, you can install desired softwares by trying the followings in order: 
 
 - use `module avail` to see if the software is already installed in the cluster. If so, use module load <name> to load the software.
@@ -30,6 +31,7 @@ Upon first logging into the cluster, you can install desired softwares by trying
 
 
 **Setting up the environment**
+
 You should follow the protocol defined by the points below to set up your environment.
 
 1. Explicitly specify your  Python or Conda path at the beginning of your `.bashrc` script , by setting  : 
@@ -46,6 +48,7 @@ conda activate <CONDAENVIRONMENT>
 
 
 **Testing**
+
 There are two steps of testing that you should follow.
 
 1. Test your bash script before submitting a job to be sure that the environment is set up accordingly. 
@@ -70,6 +73,7 @@ You should follow the protocol defined by the points below before submitting a j
 
 
 **Stanford gentzkow node**
+
 MG has purchased resources on Stanford's Sherlock 2 cluster. Jobs submitted to this partition only compete with other lab members for resources, and interactive jobs can request all available resources. The partition consists of:
 
 - A single Dell C6320 server with 20 cores, 256G of RAM, and a 200G SSD.
@@ -78,6 +82,7 @@ You can submit all your jobs to multiple partitions. This is done by setting `#S
 
 
 **Stanford Humanities and Sciences nodes**
+
 The Humanities and Sciences Dean's Office at Stanford has purchased Sherlock nodes for its researchers' exclusive use. These nodes belong to the hns partition. This partition consists of:
 
 - 10 CPU nodes, which have 64 GB of RAM and 16 multi-core CPUs, and
