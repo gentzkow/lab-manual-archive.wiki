@@ -1,4 +1,3 @@
-# Clusters 
 Computing clusters allow us to outsource computationally expensive jobs to external computer banks. If you are unsure of whether a job should be submitted to a cluster, first ask another RA and then proceed to MG and JMS if necessary.
 
 ### **SLURM**
