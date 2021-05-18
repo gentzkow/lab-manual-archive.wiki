@@ -1,4 +1,4 @@
-The main principles we follow in storing data are summarized in chapter 4 of [Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). The key points are:
+The main principles we follow in storing data are summarized in chapter 5 of [Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). The key points are:
 * Store all data in tables with unique, non-missing [keys](https://en.wikipedia.org/wiki/Unique_key)
 * Keep data [normalized](https://en.wikipedia.org/wiki/Database_normalization) as far into the code pipeline as possible
 * Eliminate redundancy -- a given set of data cleaning / building steps should only be executed once
