@@ -129,7 +129,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
 ### Deliverables
 
-  *  If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. MG/JMS will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the  [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) should be updated to clarify the issue.
+  *  If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. PIs will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the  [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) should be updated to clarify the issue.
 
   *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by PIs per the preceding.
 
