@@ -117,7 +117,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  Typos, spelling/grammar errors, unclear wording, etc. corrected (don’t forget to include table notes, figure notes, footnotes, axis labels, appendices, etc.)
 
-  *  Follow rules outlined in “Draft Style Guide” section of RA manual
+  *  Follow rules outlined in [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers)
 
   *  References to any sections of the paper or tables or figures check out, in the sense that the referenced object exists and seems to have the information promised by the reference
 
@@ -129,9 +129,9 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
 ### Deliverables
 
-  *  If you notice a recurring issue, let MG/JMS know immediately via comment thread, and provide examples in the thread. MG/JMS will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the Draft Style Guide section of the RA manual should be updated to clarify the issue.
+  *  If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. MG/JMS will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the  [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) should be updated to clarify the issue.
 
-  *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by MG/JMS per the preceding.
+  *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by PIs per the preceding.
 
 ## Task [FACT]: Check all factual claims made in the paper 
 
