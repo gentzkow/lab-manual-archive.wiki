@@ -1,4 +1,4 @@
-For style questions not explicitly addressed here, we will follow whatever the AER does.
+For style questions not explicitly addressed here, we will follow the AER. For those not addressed by the AER, we will follow the CMOS.
 
   *  Except where noted below, we use a "conversational" rule to decide where to put commas. There is no need to flag commas to be added or subtracted unless there is a clear typo or a significant issue of clarity or ambiguity.
 
