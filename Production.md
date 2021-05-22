@@ -253,7 +253,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  All nontrivial mathematical claims in the paper are documented.
 
-  *  By default, this does not include checking statements within proofs. However, MG/JMS should be consulted at the beginning of this task to confirm the desired scope.
+  *  By default, this does not include checking statements within proofs. However, PIs should be consulted at the beginning of this task to confirm the desired scope.
 
 ### Deliverables 
 
