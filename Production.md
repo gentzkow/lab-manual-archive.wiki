@@ -93,7 +93,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  All references in the bibliography are cited somewhere in the text.
 
-  *  Author names and years in text citations are correct and in-text citations follow the formatting guidance in the draft style guide including punctuation.
+  *  Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) including punctuation.
 
   *  If we are citing working papers, these have not in fact been published. If they have we should update the reference accordingly.
 
