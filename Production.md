@@ -103,7 +103,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  An updated `draft.lyx/online.lyx` file with corrected in-text citations and references.
 
-  *  A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by MG/JMS.
+  *  A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by PIs.
 
 ## Task [PROOF]: Proofread spelling, grammar, table references, math, etc. 
 
