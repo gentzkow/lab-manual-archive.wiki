@@ -17,3 +17,14 @@ See `JMSLab/Template` for a repository template.
 Modifications to the procedures under [PhD Applications](https://github.com/gslab-econ/ra-manual/wiki/PhD-Applications):
 * Instead of an Evernote notebook, please share a GoogleDrive folder with me that has the information requested
 * Instead of quarterly, we'll meet each semester, treating the summer as a semester
+
+## Weekly check-in e-mail
+
+Each week you'll get an automated reminder to send the following, referring to the previous week:
+* RA work
+  * Hours worked, broken out by github project / issue
+  * Main things you learned
+  * Anything you're finding frustrating or would like me to know or change
+* Other
+  * How are classes going?
+  * How is your independent research going?
