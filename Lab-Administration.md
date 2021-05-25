@@ -10,7 +10,7 @@ Each week you'll get an automated reminder to send the following, referring to t
   * How are classes going?
   * How is your independent research going?
 
-## GoogleCalendar
+## Google Calendar
 
 We store lab scheduling information in a Google Calendar instance.
 
