@@ -10,6 +10,8 @@ Each week you'll get an automated reminder to send the following, referring to t
   * How are classes going?
   * How is your independent research going?
 
+Please try to send your reply on the same day that you receive the e-mail.
+
 ## Google Calendar
 
 We store lab scheduling information in a Google Calendar instance.
