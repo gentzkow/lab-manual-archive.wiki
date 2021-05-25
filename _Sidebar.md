@@ -22,9 +22,8 @@
 * [Mothballing Projects](https://github.com/gentzkow/ra-manual/wiki/Mothball)
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * Gentzkow-Shapiro Lab Notes
+    - [Lab Admin](https://github.com/gslab-econ/ra-manual/wiki/Lab-Administration)
     - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
-    - [Google Calendar](https://github.com/gentzkow/ra-manual/wiki/Google-Calendar)
-    - [Evernote](https://github.com/gentzkow/ra-manual/wiki/Evernote)
 * Allcott-Gentzkow Lab Notes
     - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
     - [Autofilling Values in Papers](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values-in-Papers)
