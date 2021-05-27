@@ -30,6 +30,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 <summary>## Task [PRESS]: Notify university communications office</summary>
  
    * Check with PIs whether this is needed
+</details>
 
 ## Task [DUA]: Check DUAs for review requirements
 
