@@ -27,7 +27,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
      * Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, consult PIs.
 
 <details open>
-<summary>## Task [PRESS]: Notify university communications office</summary>
+<summary> ## Task [PRESS]: Notify university communications office</summary>
  
    * Check with PIs whether this is needed
 </details>
