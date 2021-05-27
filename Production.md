@@ -26,11 +26,9 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   *  An entire round of production should take no more than one week of work for 3-4 RAs.
      * Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, consult PIs.
 
-<details open>
-<summary> ## Task [PRESS]: Notify university communications office</summary>
+## Task [PRESS]: Notify university communications office
  
    * Check with PIs whether this is needed
-</details>
 
 ## Task [DUA]: Check DUAs for review requirements
 
