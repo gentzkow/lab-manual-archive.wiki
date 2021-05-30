@@ -4,6 +4,7 @@ Language-specific style guides are in the appendix to this RA manual:
 * [Python](https://github.com/gentzkow/ra-manual/wiki/Python)
 * [R](https://github.com/gentzkow/ra-manual/wiki/Python)
 * [Stata](https://github.com/gentzkow/ra-manual/wiki/Python)
+* [C](https://github.com/gentzkow/ra-manual/wiki/C)
 
 We store code in git repositories. The current template we use for our repositories is [here](https://github.com/gentzkow/template). The [wiki](https://github.com/gentzkow/template/wiki) for the template summarizes the detailed procedures we follow for organizing and running repositories. 
 
