@@ -10,7 +10,7 @@ Each week you'll get an automated reminder to send the following, referring to t
   * How are classes going?
   * How is your independent research going?
 
-Please try to send your reply on the same day that you receive the e-mail.
+Please try to send your reply on the same day that you receive the e-mail. It's fine to share info via a dynamic tool (e.g. GoogleDoc) but if you do please also attach it in a static format (e.g. Excel file).
 
 ## Google Calendar
 
