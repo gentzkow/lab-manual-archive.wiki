@@ -288,7 +288,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
 ### Work allocation
 
-   *  Consult MG/JMS. 
+   *  Consult PIs. 
 
 ### Goals 
 
