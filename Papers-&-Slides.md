@@ -16,4 +16,4 @@ We use data visualization to help uncover and exhibit patterns in data and to co
 
 ## Appendices
 * [Paper Style Guide](https://github.com/gentzkow/ra-manual/wiki/Papers)
-* [Autofilling Values](https://github.com/gslab-econ/ra-manual/wiki/Autofilling-Values)
+* [Autofilling Values in Papers](https://github.com/gslab-econ/ra-manual/wiki/Autofilling-Values)
