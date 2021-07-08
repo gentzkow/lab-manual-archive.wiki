@@ -10,6 +10,7 @@
 * [Releases](https://github.com/gentzkow/ra-manual/wiki/Releases)
 ---
 ### Appendices
+* [Autofilling Values](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values)
 * [IT Support](https://github.com/gentzkow/ra-manual/wiki/IT-Support)
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
@@ -26,5 +27,4 @@
     - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
 * Allcott-Gentzkow Lab Notes
     - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
-    - [Autofilling Values in Papers](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values-in-Papers)
 * [JMSLab Notes](https://github.com/gslab-econ/ra-manual/wiki/JMSLab-Notes)
