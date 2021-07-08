@@ -4,13 +4,9 @@ To facilitate reproducibility, figures and tables should always be generated pro
 
 ## In-text values
 
-Frequently, it is necessary to include values derived from calculations in the text of a document. For example, we may wish to reference a coefficient from a regression specification. To facilitate reproducibility and avoid text from becoming outdated, it is recommended to include values programatically. Below, we detail two method for doing so. 
+Frequently, it is necessary to include values derived from calculations in the text of a document. For example, we may wish to reference a coefficient from a regression specification. To facilitate reproducibility and avoid text from becoming outdated, it is recommended to include values programatically. Below, we detail methods for doing so.
 
-### Method 1
-
-Include the value as a TeX macro.
-
-#### LyX
+### LyX
 
 1. Go to `Document`, `Settings`, and then `LaTeX Preamble`. Paste in the following. Here, `scalars` refers to a `scalars.tex` file located in the same directory as the LyX document. You may rename `scalars` according to your preferences. For example, `\input{../more_scalars}` would refer to a `more_scalars.tex` file located in the parent directory of the LyX document.
 
@@ -27,7 +23,7 @@ Include the value as a TeX macro.
 
 3. Use the macro `\scalarmath` to display the value in math mode. Use the macro `\scalartext` to display the value in text mode.
 
-#### LaTeX
+### LaTeX
 
 1. In the document preamble, paste in the following. Here, `scalars` refers to a `scalars.tex` file located in the same directory as the LyX document. You may rename `scalars` according to your preferences. For example, `\input{../more_scalars}` would refer to a `more_scalars.tex` file located in the parent directory of the LyX document.
 
@@ -43,10 +39,6 @@ Include the value as a TeX macro.
 ```  
 
 3. Use the macro `\scalarmath` to display the value in math mode. Use the macro `\scalartext` to display the value in text mode.
-
-### Method 2
-
-Use the `textfill` package of `gslab_make`. Method 2 should only be used for particularly complicated instances of text.
 
 ### Comments
 
