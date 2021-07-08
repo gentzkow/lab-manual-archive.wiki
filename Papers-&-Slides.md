@@ -1,5 +1,3 @@
-Style conventions we use in papers are on the style guide page [here](https://github.com/gentzkow/ra-manual/wiki/Papers).
-
 ## BibTeX
 
 BibTex should be used according to the discretion of the PIs on the project. Regardless, the process for inline citations is as follows:
@@ -15,3 +13,7 @@ Within the LyX documents, two types of comments may be used. Yellow LyX comments
 ## Plots
 
 We use data visualization to help uncover and exhibit patterns in data and to communicate information to our audiences. Every visualization—graph, map, or image—you create should be easy to interpret and follow the guidelines in [Schwabish 2014](http://www.jstor.org/stable/43193723?seq=1#page_scan_tab_contents). 
+
+## Appendices
+* [Style Guide](https://github.com/gentzkow/ra-manual/wiki/Papers).
+* [Autofilling Values]()
