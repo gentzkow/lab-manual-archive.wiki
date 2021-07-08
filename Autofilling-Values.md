@@ -42,5 +42,5 @@ Frequently, it is necessary to include values derived from calculations in the t
 
 ### Comments
 
-In cases where including a hard-coded value in-text is unavoidable, include a red LaTeX [comment](https://github.com/gentzkow/ra-manual/wiki/Paper-Production#comments) for fact-checking. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted.
+In cases where including a hard-coded value in-text is unavoidable, include a red LaTeX comment for fact-checking. Yellow LyX comments should be used for comments between coauthors to be resolved and deleted.
 
