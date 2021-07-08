@@ -10,6 +10,8 @@ BibTex should be used according to the discretion of the PIs on the project. Reg
 
 We use data visualization to help uncover and exhibit patterns in data and to communicate information to our audiences. Every visualization—graph, map, or image—you create should be easy to interpret and follow the guidelines in [Schwabish 2014](http://www.jstor.org/stable/43193723?seq=1#page_scan_tab_contents). 
 
+Plots should always be exported in a high quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
+
 ## Appendices
 * [Paper Style Guide](https://github.com/gentzkow/ra-manual/wiki/Papers)
 * [Autofilling Values in Papers](https://github.com/gslab-econ/ra-manual/wiki/Autofilling-Values)
