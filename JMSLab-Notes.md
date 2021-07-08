@@ -12,6 +12,12 @@ We typically work with an unsynced local copy of the datastore and then sync bac
 
 See `JMSLab/Template` for a repository template.
 
+## Graphics
+
+Graphics files should each be exported in two formats:
+* EPS (or PDF if EPS not available)
+* PNG
+
 ## PhD Applications
 
 Modifications to the procedures under [PhD Applications](https://github.com/gslab-econ/ra-manual/wiki/PhD-Applications):
