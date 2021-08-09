@@ -4,7 +4,7 @@ For style questions not explicitly addressed here, we will follow the AER. For t
 
   *  References to numbered tables, figures, figure panels, sections, and appendixes should be capitalized: “See Table 3” not “See table 3.”
  
-  * References to numbered equations should be lowercase: "See equation (3)" not "See Equation (3)". 
+  * References to numbered equations should be lowercase and put the equation number in parentheses: "See equation (3)" not "See Equation (3)". 
 
   *  Use “serial comma”: “apples, pears, and bananas” not “apples, pears and bananas.”
 
