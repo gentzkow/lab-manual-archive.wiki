@@ -10,7 +10,7 @@ For style questions not explicitly addressed here, we will follow the AER. For t
 
   *  No commas before years in parenthetical references: “(Gentzkow and Shapiro 2006)” not “(Gentzkow and Shapiro, 2006).”
 
-  *  Use “et al.” for references to papers with three or more authors: “Gentzkow et al. 2004” not “Gentzkow, Glaeser, and Goldin 2004.”
+  *  Use “et al.” for references to papers with four or more authors: “Gentzkow et al. 2015” not “Gentzkow, Petek, Shapiro and Sinkinson 2015.”
 
   *  Separate multiple references in parenthetical references with semicolons not commas: “(Gentzkow and Shapiro 2006; Shapiro 2012)” not “(Gentzkow and Shapiro 2006, Shapiro 2012)”
 
