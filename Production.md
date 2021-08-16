@@ -143,7 +143,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
 ### Goals 
 
-  *  Every quantitative/factual claim made in the paper is supported by (i) a citation, (ii) an entry in a table, (iii) a figure, or (iv) a result shown in a supporting pdf document within the drafts directory (e.g., text.pdf). Log files external to the drafts do not qualify as supporting documents.
+  *  Every quantitative/factual claim made in the paper is either autofilled or is supported by (i) a citation, (ii) an entry in a table, (iii) a figure, or (iv) a result shown in a supporting pdf document within the drafts directory (e.g., text.pdf). Log files external to the drafts do not qualify as supporting documents.
 
   *  If a fact is supported by a citation, it is not necessary to check the paper or book we are citing to verify that it contains the fact.
 
