@@ -197,7 +197,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  A single pdf document with proposed changes to acknowledgments clearly marked using Adobe Acrobat’s commenting tools. Comments should identify acknowledgments that need to be added along with proposed wording, as well as proposed revisions to existing acknowledgments. Comments should identify the source in the repository of the relevant user agreement.
 
-  *  Data sources and user agreements should be clearly indicated in the documentation for the raw data in the repository. The raw data directory should be updated if this is not the case.
+  *  Data sources and user agreements should be clearly indicated in the readme and /docs of the raw data directories used by the project. The raw data directories should be updated if this is not the case.
 
 ## Task [THANK]: Check acknowledgment of comments and funding
 
