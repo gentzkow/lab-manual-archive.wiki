@@ -62,12 +62,13 @@ For many, but not all, releases we may want to have an associated replication pa
 1. Remove all files and repositories besides `code/`, `external.txt`, `input.txt`, and `make.py`. The only exception is that `paper_slides/output` should still contain the final paper and slides.
 2. Ensure that all comments within the LyX documents are removed.
 3. Delete any unused code files and remove them from the corresponding `make.py`.
-4. Ensure that there is a well-documented README of how to obtain any relevant data outside of what we have permission to share.
-5. Move the repo as it currently stands to a new repo and delete the git history by removing `.git/`. Leave `.gitignore` and `.gitattributes` within the repo.
-6. Initialize a new git history by using the command `git init`.
-7. Zip the folder.
-8. Run the entire repo using the command `python run_all.py` to ensure that it is indeed possible to create the appropriate output with this repo. If this does not run succesfully, use the zipped version of the repo to make changes since this will have the appropriate intermediate files already removed. Return to (7).
-9. Attach the zipped folder as a binary to your release.
+4. Replace any git submodules (e.g., gslab_make) with directories committed directly to the repository
+5. Ensure that there is a well-documented README of how to obtain any relevant data outside of what we have permission to share.
+6. Move the repo as it currently stands to a new repo and delete the git history by removing `.git/`. Leave `.gitignore` and `.gitattributes` within the repo.
+7. Initialize a new git history by using the command `git init`.
+8. Zip the folder.
+9. Run the entire repo using the command `python run_all.py` to ensure that it is indeed possible to create the appropriate output with this repo. If this does not run succesfully, use the zipped version of the repo to make changes since this will have the appropriate intermediate files already removed. Return to (7).
+10. Attach the zipped folder as a binary to your release.
 
 ## Using releases
 
