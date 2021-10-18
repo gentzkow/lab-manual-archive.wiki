@@ -234,7 +234,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 ### Goals 
 
   *  Color plots print well in black and white; markers are sufficiently distinct
-  *  Plots follow the guidelines in [Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization).
+  *  Plots follow [our guidelines](https://github.com/gslab-econ/ra-manual/wiki/Papers-&-Slides#plots)
 
 ### Deliverables 
 
