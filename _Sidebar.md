@@ -10,6 +10,7 @@
 * [Releases](https://github.com/gentzkow/ra-manual/wiki/Releases)
 ---
 ### Appendices
+* [Practice Task](https://github.com/gslab-econ/ra-manual/wiki/Practice-Task)
 * [Autofilling Values](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values)
 * [IT Support](https://github.com/gentzkow/ra-manual/wiki/IT-Support)
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
