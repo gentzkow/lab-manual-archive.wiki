@@ -18,6 +18,10 @@ Graphics files should each be exported in two formats:
 * EPS (or PDF if EPS not available)
 * PNG
 
+## Code
+
+We use a 4-space indentation standard for code editors, consistent with [PEP 8](https://www.python.org/dev/peps/pep-0008/#indentation).
+
 ## Typesetting
 
 When preparing a paper for typesetting we will follow roughly this approach, with suitable modifications depending on template:
