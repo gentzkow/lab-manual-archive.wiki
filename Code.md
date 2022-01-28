@@ -23,3 +23,7 @@ Team members should take the time to improve code they are modifying or extendin
 No line of code should be more than 100 characters long. All languages we work in allow you to break a logical line across multiple lines on the page (e.g, using `///` in Stata or `...` in Matlab). You may want to set your editor to show a “margin” at 100 characters.
 
 Functions should not typically be longer than 200 lines.
+
+## NOtes
+
+We use a 4-space indentation standard for code editors, consistent with [PEP 8](https://www.python.org/dev/peps/pep-0008/#indentation).
