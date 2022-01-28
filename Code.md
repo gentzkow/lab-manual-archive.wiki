@@ -24,6 +24,6 @@ No line of code should be more than 100 characters long. All languages we work i
 
 Functions should not typically be longer than 200 lines.
 
-## Notes
+## Standards
 
 We use a 4-space indentation standard for code editors, consistent with [PEP 8](https://www.python.org/dev/peps/pep-0008/#indentation).
