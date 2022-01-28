@@ -23,7 +23,7 @@ Functions should not typically be longer than 200 lines.
 
 We use a 4-space indentation standard for code editors, consistent with [PEP 8](https://www.python.org/dev/peps/pep-0008/#indentation).
 
-See also our language-specific style guides
+See also our language-specific style guides:
 * [Python](https://github.com/gslab-econ/ra-manual/wiki/Python)
 * [R](https://github.com/gslab-econ/ra-manual/wiki/R)
 * [Stata](https://github.com/gslab-econ/ra-manual/wiki/Stata)
