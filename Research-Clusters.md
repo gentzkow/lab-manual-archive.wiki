@@ -18,8 +18,6 @@ ssh SUNetID@login.sherlock.stanford.edu
 ```
 For first time logging in, please check this  [Sherlock guide](https://www.sherlock.stanford.edu/docs/getting-started/connecting/) to set up your credentials.
 
-On Sherlock, we should clone our directories to personal folders in `gentzkow` that can be accessed via running the command `cd $OAK`.
-
 
 #### **Installing and loading software**
 Upon first logging into the cluster, you can install desired softwares by trying the followings in order: 
@@ -68,7 +66,22 @@ Remember to remove the  `owners partition` to run your full job as you do not ha
 After setting up your environment and testing your code you can submit a job.
 Cluster-specific guides on submitting and running jobs can be found [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/) for Sherlock.
 
-You should follow the protocol defined by the points below before submitting a job.
+
+#### **Different storage locations**
+
+Sherlock provides access to [multiple file systems](https://www.sherlock.stanford.edu/docs/storage/) with different storage characteristics. We recommend following the below workflow.
+
+1.  Clone any GitHub directory to one's personal folder in `gentzkow`. These  can be accessed via running the command `cd $OAK`
+2. Rsync the entire repository and external inputs to `SCRATCH`
+3. Run the job within `SCRATCH`
+4. Commit the job 
+5. Rsync back to `OAK`
+
+
+In certain circumstances, `L_SCRATCH` is preferred to `SCRATCH`. This is the case if : 
+i)  The job involves the creating of will  temp files created by scripts 
+Or
+ii) If the job involves small (<100GB) files that  need to be read/written onto  many times in the course of a job 
 
 
 
