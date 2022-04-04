@@ -29,7 +29,7 @@ At the end of each academic quarter, we will have a meeting to discuss:
 
 You are responsible for scheduling this meeting. Please e-mail us by week 10 of the quarter to schedule the meeting. When you e-mail, please include the following information in your e-mail:
 
-  *  Grades from any courses you have taken at Stanford or other instutions in previous quarters.
+  *  Grades from any courses you have taken while in the lab.
 
   *  A list of courses taken in the current quarter with whatever information you have on grade outcomes (exam grades, problem set grades, etc.)
 
