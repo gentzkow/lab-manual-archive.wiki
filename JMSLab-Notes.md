@@ -10,7 +10,7 @@ We typically work with an unsynced local copy of the datastore and then sync bac
 
 ## Template
 
-See `JMSLab/Template` for a repository template.
+See [`JMSLab/Template`](https://github.com/JMSLab/Template) for a repository template.
 
 By default we disable github actions workflows for private repositories, but in some cases (e.g., package repositories) we may want to discuss enabling them.
 
