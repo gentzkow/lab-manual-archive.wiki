@@ -12,11 +12,13 @@ We typically work with an unsynced local copy of the datastore and then sync bac
 
 See `JMSLab/Template` for a repository template.
 
+By default we disable github actions workflows for private repositories, but in some cases (e.g., package repositories) we may want to discuss enabling them.
+
 ## Graphics
 
 Graphics files should each be exported in two formats:
 * EPS (or PDF if EPS not available)
-* PNG
+* PNG (or SVG if PNG not available)
 
 ## Typesetting
 
