@@ -16,7 +16,7 @@ Every commit must have a commit message whose first line has the form `#X Descri
 
 Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
 
-Any commit to master, that is merged to master, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `make.py`). 
+Any commit to `main`, that is merged to `main`, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `make.py`). 
 
 ## Pull Request
 
