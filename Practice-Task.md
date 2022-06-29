@@ -7,9 +7,20 @@
 
 Make sure you follow all procedures in the RA manual (e.g., issue threads, branching, and [time tracking](https://github.com/gslab-econ/admin/wiki/Time-Tracking)).
 
-#### Basic functionality
+#### 1) Basic functionality
 * Create your own public repository from the [gentzkow template](https://github.com/gentzkow/template) and invite the practice task assigner as a collaborator on your GitHub repo.
 * Run the repository from beginning to end to replicate the output. 
 * Open a new issue following the guidelines described in the RA manual and modify the code in the `data` folder so that the histogram in `output/chips_sold.pdf` displays percentages instead of counts. To update the `data` folder with your new histogram as an output, you should run `data/make.py`. Then, to make sure your changes are reflected in the paper, you should run `paper_slides/make.py`. Commit. Open a Pull Request once you are done to merge your work into the master repository and ask the practice task assigner for peer review. Close the issue with a summary and final deliverable. 
 *  Repeat the same steps as above but this time to modfiy the code in `analysis/code/analyze_data.py` to run an additional regression only on the subset of years greater or equal to 1960.  Export the model coefficient, standard errors and p-value into a new table output (similarly to what is currently done in the code for the full set of years) and add your new table to the [paper](paper_slides/code/paper.lyx).
-* Complete the task.  
+* Complete the task. 
+
+#### 2) Sherlock Extension
+* Log on to Sherlock following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/). 
+* Set up your personal directory under `$OAK`. You can review the Research Cluster [section](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) of the ra-manual if needed. 
+* Set up Dropbox, GitHub and Rclone on Sherlock. You can follow the instructions [here](https://www.sherlock.stanford.edu/docs/storage/data-transfer/) and [here](https://www.sherlock.stanford.edu/docs/software/using/rclone/).  
+* Clone the `template` repository under your perosnal directory. 
+* Set up the repository following the instructions in the [ReadMe](https://github.com/gentzkow/template/blob/master/README.md).
+* Run the `data` module within your terminal. 
+* Submit a job to run the full repository, following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/).  
+
+
