@@ -99,11 +99,15 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  The references list is correct and uses a consistent style. (It is not important which style guide we follow, just that we are consistent.)
 
+  *  URLs in the references list are [saved in the internet archive](https://help.archive.org/help/save-pages-in-the-wayback-machine/#:~:text=Browser%20extensions%20and%20add%2Dons,give%20you%20a%20permanent%20URL.) if possible. (References list can still use the original URL rather than the archive URL.)
+
 ### Deliverables 
 
   *  An updated `draft.lyx/online.lyx` file with corrected in-text citations and references.
 
   *  A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by PIs.
+
+  *  A list of URLs newly saved to the internet archive.
 
 ## Task [PROOF]: Proofread spelling, grammar, table references, math, etc. 
 
