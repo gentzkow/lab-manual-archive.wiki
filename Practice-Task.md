@@ -5,7 +5,7 @@
 
 ### Task Description
 
-Make sure you follow all procedures in the RA manual (e.g., issue threads, branching, and [time tracking](https://github.com/gslab-econ/admin/wiki/Time-Tracking)).
+Make sure you follow all procedures in the RA manual (e.g., issue threads and branching).
 
 #### 1) Basic functionality
 * Create your own public repository from the [gentzkow template](https://github.com/gentzkow/template) and invite the practice task assigner as a collaborator on your GitHub repo.
