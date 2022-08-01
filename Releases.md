@@ -72,8 +72,10 @@ For many, but not all, releases we may want to have an associated replication pa
 
 ## Using releases
 
-### Dropbox rewind
+### Dropbox data
 If the repository incorporates data stored on Dropbox, ensure that for any re-run the outside data is in the proper state. Dropbox has a "rewind" feature, so you can go to the relevant repositories and choose to restore the state of the repository as it was on the date that the release was made. These changes affect all users of the Dropbox folder so be sure to revert to the most up to date status after use.
+
+In certain cases, the release should also have a link to a corresponding data snapshot on Dropbox. The snapshot is a folder `gslab_data_snapshots/[name-of-repo]-[release-commit-#]`. The folder should contain the version copy of the repository corresponding to the release (`repo`) and a copy of the raw folders from Dropbox used on the repo (`data_dropbox`). Ideally, the folders and files should be compressed at the highest level possible, and each `.zip` file should not contain more than 50Gb of uncompressed data. A lab member with Team admin access should add the folder to `gslab_data_snapshots` using the Admin console, and confirm all sub-folders only have view-only access to users. 
 
 ### Outside repositories
 In the case where a project needs the output from another repository, we recommend using stable output stored in the `releases` folder. In the case that the two projects must be worked on side by side `rsync` is useful and can be added to `make` files to ensure data is up to date before each release.
