@@ -16,12 +16,18 @@ Make sure you follow all procedures in the RA manual (e.g., issue threads and br
 6. Complete the task. 
 
 #### 2) Sherlock Extension
-* Log on to Sherlock following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/). 
-* Set up your personal directory under `$OAK`. You can review the Research Cluster [section](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) of the ra-manual if needed. 
-* Set up Dropbox, GitHub and Rclone on Sherlock. You can follow the instructions [here](https://www.sherlock.stanford.edu/docs/storage/data-transfer/) and [here](https://www.sherlock.stanford.edu/docs/software/using/rclone/).  
-* Clone the `template` repository under your perosnal directory. 
-* Set up the repository following the instructions in the [ReadMe](https://github.com/gentzkow/template/blob/master/README.md).
-* Run the `data` module within your terminal. 
-* Submit a job to run the full repository, following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/).  
+* __Thoroughly__ review the purpose and features of Sherlock in the [Research Clusters](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) section of the RA Manual Wiki.
+* Log on to Sherlock following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/). Ensure you have access to the correct partitions (`$OAK`, `$HOME`, `$GROUP_HOME`, `$SCRATCH`, and `$GROUP_SCRATCH`) with the `sh_part` command. If you do not have access to `$OAK`, ask a lab member for access.
+* Set up your personal directory under `$OAK`. You can review the [Research Clusters](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) section of the ra-manual if needed. 
+* Set up Dropbox and Rclone on Sherlock. You can follow the instructions [here](https://www.sherlock.stanford.edu/docs/storage/data-transfer/) and [here](https://www.sherlock.stanford.edu/docs/software/using/rclone/).  
+* Initialize GitHub usage on Sherlock by [generating](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) a new SSH key and [adding](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) it to Sherlock. 
+* Clone the remote `template` repository to your personal directory in `$OAK`.
+* Set up the repository following the instructions in the [ReadMe](https://github.com/gentzkow/template/blob/master/README.md). To install `miniconda`, see the instructions in the [Research Clusters](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) section (this installation process is distinct from the standard `template` setup). 
+* To check that the `template` repository is operating as expected, run the `data` module within your terminal. You should see the standard output appear in your `$OAK` directory.
+  * _Note_: You will not need to set up command line usage on Sherlock - simply load the relevant applications with the `module spider` and `ml <application/version>` commands. For more on this, see Setting up the environment in the [Research Clusters](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) section.
+* Create a new issue following the guidelines on the RA Manual, and modify the code in `analysis/code/analyze_data.py` to cluster standard errors at the county-level. 
+  * _Note_: You may either follow the instructions in the [Research Clusters](https://github.com/gslab-econ/ra-manual/wiki/Research-Clusters) section to make these file edits directly in Sherlock, or make the edits locally and pull to your Sherlock directory from a remote `Git` repository.
+* Add a new regression table capturing the revised outputs to the paper in `paper_slides/code/paper.lyx`. Caption the table mentioning the two-way fixed effects the model uses, and that the std. errors are clustered at the county level.
+* Submit a job to run the full repository with these edits, following the instructions [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/).
 
 
