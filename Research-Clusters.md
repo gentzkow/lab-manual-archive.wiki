@@ -33,6 +33,7 @@ Upon logging into the cluster, you can install desired software by inputting the
   - Generally, you will want to load the _latest versions_ of these modules in Sherlock: **`Stata`**, **`Lyx`**, **`texlive/2019`**, **`Git`**, and **`Git LFS`**. 
   - If you are using `miniconda` (as recommended), **do not load Python or R modules locally from Sherlock**.
   - If you are _not_ using `miniconda`, you should additionally load **`R/<latest_version>`** and **`Python/3.6.1`**.
+  - For more information on `miniconda`, see **Installing miniconda on Sherlock** below.
 
 ##### B) _Installing Software_
 
