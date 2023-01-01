@@ -46,7 +46,7 @@ save_tex <- function(scalar_list, scalar_names = NULL, digits = 2, filename){
 
 This function can be further modified to fit any numeric format required by the project (e.g., using a comma to separate thousands or limiting the number of decimal places displayed). We recommend including this function in single script that can be called by a script in any module (e.g., in a `utils.R`). An example of how to use the `save_tex` function is the following:
 
-In a script estimating an average treatment effect in the main dependent variable: 
+* In a script estimating an average treatment effect in the main dependent variable 
 ```R
 scalars <- list(
     "MainEffect"   = results_df$ate,
@@ -60,7 +60,7 @@ save_tex(
     filename = "analysis/output/scalars/main_effect_scalars.tex"
 )
 ```
-Then in the LaTeX document
+* In the LaTeX document
 
 ```LaTeX
 %% Preamble
@@ -68,7 +68,7 @@ Then in the LaTeX document
 ...
 
 %% Main text
-The models suggests that the effect of the intervention was of {\MainEffect} units ($p = {\MainEffectPval}$).
+The models suggests that the effect of the intervention was of {\MainEffect} units($p = {\MainEffectPval}$).
 
 ```
 
