@@ -22,6 +22,7 @@
     - [Stata](https://github.com/gslab-econ/ra-manual/wiki/Stata)
     - [C](https://github.com/gslab-econ/ra-manual/wiki/C)
 * [Mothballing Projects](https://github.com/gentzkow/ra-manual/wiki/Mothball)
+* [Recruiting on Social Media](https://github.com/gslab-econ/lab-manual/wiki/Recruiting-on-Social-Media)
 * [PhD Applications](https://github.com/gentzkow/ra-manual/wiki/PhD-Applications)
 * Gentzkow-Shapiro Lab Notes
     - [Lab Admin](https://github.com/gslab-econ/ra-manual/wiki/Lab-Administration)
