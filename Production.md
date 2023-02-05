@@ -217,6 +217,9 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  Seminar participants and those who provided comments are acknowledged.
 
+  *  RAs / predocs are acknowledged (default language: "We thank our many dedicated research assistants for our contributions to this project.")
+
+
 ### Deliverables
 
   *  A list of unacknowledged sources of funding and comments.
