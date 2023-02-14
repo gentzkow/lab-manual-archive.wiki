@@ -40,7 +40,7 @@ The job of the peer reviewer is to verify that:
    *  The deliverable is clear, complete, and conforms to the standards [here](https://github.com/gentzkow/ra-manual/wiki/Issues#deliverable)
    *  Files committed to the repository conform to our organizational and code style rules 
    *  Empirical and theoretical results are clear and appear correct
-   *  Data meet our [integrity criteria](https://github.com/gslab-econ/lab-manual/wiki/Data#checking-data-integrity)
+   *  Saved data meet our [integrity criteria](https://github.com/gslab-econ/lab-manual/wiki/Data#checking-data-integrity)
 
 It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review. When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
 
