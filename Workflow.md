@@ -45,6 +45,8 @@ It is not typically the job of the peer reviewer to go over every detail of the 
 
 All peer review comments should be made on the pull request itself, not on the original issue. Revision to the code and other files in the repository as part of the peer review process shall be made in the original issue branch (`issueXXX_description`). The pull request will automatically track changes made in the branch.
 
+For peer review involving data, there are additional steps summarized [here](https://github.com/gslab-econ/lab-manual/wiki/Data#data-peer-review).
+
 ## Merge
 
 When peer review is complete, the output is finalized, and issue-specific content like the `/issue/` subdirectory has been deleted, the issue branch should be merged back to `master` using a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/). You can normally perform this merge automatically from the pull request page on Github.
