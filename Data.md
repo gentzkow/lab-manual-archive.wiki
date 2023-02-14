@@ -38,10 +38,10 @@ Our gslab tools libraries include a command called `save_data` that is designed 
 
 We have versions of the command for R ([here](https://github.com/gslab-econ/gslab_r/blob/master/SaveData/R/SaveData.R)), Stata ([here](https://github.com/gslab-econ/gslab_stata/tree/master/gslab_misc/ado)), and Python ([here](https://github.com/gslab-econ/gslab_python/tree/master/gslab_misc/SaveData)). Detailed documentation is provided in the code and/or help files for these commands.
 
-Any code that saves data files should use `save_data` rather than the build in save commands in R / Stata / Python. Exceptions should be rare and the rationale for them should be documented in a comment in the code.
+Any code that saves data files should use `save_data` rather than the built-in save commands in R / Stata / Python. Exceptions should be rare and the rationale for them should be documented in a comment in the code.
 
 
-## Data peer review
+## Checking data integrity
 
 Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data` (which in turn guarantees that keys exist, are non-missing, and are unique), and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data reported in the manifests matches expectations, including:
 
