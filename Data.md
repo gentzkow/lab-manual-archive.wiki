@@ -43,7 +43,7 @@ Any code that saves data files should use `save_data` rather than the built-in s
 
 ## Checking data integrity
 
-Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data` (which in turn guarantees that keys exist, are non-missing, and are unique), and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data reported in the manifests matches expectations, including:
+Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data`, and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data reported in the manifests matches expectations, including:
 
 * Total number of observations in the table
 * Number of missing values for each variable
