@@ -34,15 +34,25 @@ When tasks are completed, all related files should either completed (all files a
 
 ## `save_data`
 
-Our gslab tools libraries include a command called `save_data` that is designed to enforce best practices w/ data files. It (i) requires that a user explicitly specify a key for each data file at the time it's saved, (ii) checks that key is unique and non-missing, (iii) [optionally] sorts the data by the key, and (iv) outputs a data manifest log recording summary statistics of the variables. We have versions of the command for R ([here](https://github.com/gslab-econ/gslab_r/blob/master/SaveData/R/SaveData.R)), Stata ([here](https://github.com/gslab-econ/gslab_stata/tree/master/gslab_misc/ado)), and Python ([here](https://github.com/gslab-econ/gslab_python/tree/master/gslab_misc/SaveData)). Detailed documentation is provided in the code and/or help files for these commands.
+Our gslab tools libraries include a command called `save_data` that is designed to enforce best practices w/ data files. It (i) requires that a user explicitly specify a key for each data file at the time it's saved, (ii) checks that key is unique and non-missing, (iii) [optionally] sorts the data by the key, and (iv) outputs a data manifest log recording summary statistics of the variables. The data manifest makes it easy to diff data in Git and to quickly spot check features of the data on peer review without opening the data files themselves.
+
+We have versions of the command for R ([here](https://github.com/gslab-econ/gslab_r/blob/master/SaveData/R/SaveData.R)), Stata ([here](https://github.com/gslab-econ/gslab_stata/tree/master/gslab_misc/ado)), and Python ([here](https://github.com/gslab-econ/gslab_python/tree/master/gslab_misc/SaveData)). Detailed documentation is provided in the code and/or help files for these commands.
 
 Any code that saves data files should use `save_data` rather than the build in save commands in R / Stata / Python. Exceptions should be rare and the rationale for them should be documented in a comment in the code.
 
 
 ## Data peer review
 
-Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data` (which in turn guarantees that keys exist, are non-missing, and are unique), and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data tables conform to expectations, including:
+Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data` (which in turn guarantees that keys exist, are non-missing, and are unique), and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data reported in the manifests matches expectations, including:
 
 * Total number of observations in the table
 * Number of missing values for each variable
 * Mean, min, and max of each variable
+
+For data that we expect to be used extensively downstream, the assignee or peer reviewer may suggest additional data integrity checks such as:
+
+* Relationships among table keys match expectations (e.g., the number of unique values of the variable `county_id` in an individual-level table is equal to or less than the number of unique values in the associated county-level table)
+
+* Relationships among variables match expectations (e.g., the variable `total_spending` in a county-level table matches the sum of spending by county in the individual-level table)
+
+* Values in downstream tables pass spot checks against the raw data (e.g., if we re-compute the county-level `total_spending` by hand for a half dozen cases in the raw data file this matches the downstream value)
