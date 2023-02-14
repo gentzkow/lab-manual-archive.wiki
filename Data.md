@@ -4,7 +4,8 @@ The main principles we follow in storing data are summarized in chapter 5 of [Co
 * Eliminate redundancy -- a given set of data cleaning / building steps should only be executed once
 
 
-## Raw Data
+## Raw Data Directories
+
 Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox.
 
 **Every raw directory must have a detailed [`readme.md`](https://github.com/gentzkow/ra-manual/blob/master/docs/readme.md) file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
@@ -14,6 +15,7 @@ Codebooks, data use agreements, and other documentation should be placed in a `/
 We aim to store enough documentation in `readme.md` and `/docs/` that if we lost access to the original data source we would have everything we need to understand the data, reference it in a paper, and make sure we are adhering to the terms of our agreements.
 
 Raw directories can contain code to perform preprocessing steps necessary to produce files ready to be used downstream (e.g., file conversions, appending files together, etc.). In this case the data in its original form should be stored in an `/orig/` subdirectory and the preprocessed data should be stored in an `/output/` or `/data/` subdirectory.
+
 
 ## Storage
 
@@ -28,3 +30,19 @@ _It is important to remember that because github stores every commit, once a fil
 We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox) when possible, or occasionally in other large-scale storage locations.
 
 When tasks are completed, all related files should either completed (all files are clean, documented, and stored in shared locations ready for others to use them) or abandoned (all files deleted), but never left indefinitely in a half-finished state. At any given time, we should be able to wipe clean the storage on our local machines, scratch spaces, etc. with little or no substantive loss.
+
+
+## `save_data`
+
+Our gslab tools libraries include a command called `save_data` that is designed to enforce best practices w/ data files. It (i) requires that a user explicitly specify a key for each data file at the time it's saved, (ii) checks that key is unique and non-missing, (iii) [optionally] sorts the data by the key, and (iv) outputs a data manifest log recording summary statistics of the variables. We have versions of the command for R ([here](https://github.com/gslab-econ/gslab_r/blob/master/SaveData/R/SaveData.R)), Stata ([here](https://github.com/gslab-econ/gslab_stata/tree/master/gslab_misc/ado)), and Python ([here](https://github.com/gslab-econ/gslab_python/tree/master/gslab_misc/SaveData)). Detailed documentation is provided in the code and/or help files for these commands.
+
+Any code that saves data files should use `save_data` rather than the build in save commands in R / Stata / Python. Exceptions should be rare and the rationale for them should be documented in a comment in the code.
+
+
+## Data peer review
+
+Any time data and/or data building code are merged back to master, the issue assignee and peer reviewer should confirm that all data files are accompanied by data file manifest(s) from `save_data` (which in turn guarantees that keys exist, are non-missing, and are unique), and/or that any exceptions to this are intentional and documented. They should also take time to confirm that the structure and features of data tables conform to expectations, including:
+
+* Total number of observations in the table
+* Number of missing values for each variable
+* Mean, min, and max of each variable
