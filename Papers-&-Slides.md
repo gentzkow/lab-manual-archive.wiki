@@ -10,7 +10,7 @@ BibTex should be used according to the discretion of the PIs on the project. Reg
 
 We use data visualization to help uncover and exhibit patterns in data and to communicate information to our audiences. Every visualization—graph, map, or image—you create should be easy to interpret and follow the guidelines in [Schwabish 2014](http://www.jstor.org/stable/43193723?seq=1#page_scan_tab_contents). 
 
-Plots should always be exported in a high quality format such as EPS or PDF. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
+Each plot should be exported in both PDF and PNG format. The PDF version is used in papers/slides as it is a high-quality scalable format, while the PNG version is used in the development process as it is diffable. To facilitate reproducibility, it is recommended to specify as many details (e.g., size, resolution) as possible when exporting a figure.
 
 ## Scalars
 
