@@ -30,7 +30,7 @@ The pull request should be assigned to the assignee of the original issue.
 
 If the work in the issue affects the main paper draft, the pull should include a PDF diff comparing the draft before vs. after the work in the issue.
 
-When the pull request is merged, you should delete the issue branch.
+When the pull request is merged, you should delete the corresponding issue branch.
 
 ## Peer Review
 
