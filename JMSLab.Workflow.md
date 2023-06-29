@@ -24,5 +24,5 @@ Our workflow is based on [Github flow](https://docs.github.com/en/get-started/qu
       * **Squash-merge** the issue branch back to the `main` branch (production deliverables).
       * **Delete** the issue branch (all deliverables).
       * **Comment** in the original issue summarizing what is accomplished and including a stable link to the latest version of the deliverable.
-* **Prioritize** work in the order older _pull requests_ > newer _pull requests_ > older _issues_ > newer _issues_
-      * Age is defined by github numbering.
+* **Prioritize** work in the order older pull requests > newer pull requests > older issues > newer issues.
+  * Age is defined by github numbering.
