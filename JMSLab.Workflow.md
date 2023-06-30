@@ -12,17 +12,17 @@ Our workflow is based on [Github flow](https://docs.github.com/en/get-started/qu
     * you have completed a discrete chunk of work
     * you have devoted at least one day of work to the _issue_ since the last update
     * you have not worked on the _issue_ for at least 5 business days since the last update
-  * **Open** a _pull request_ when the goals of the _issue_ are completed.
-    * **Assign** one or more _reviewers_.
-    * **Assign** one or more _assignees_.
-      * These are usually the original _assignees_ on the _issue_.
-    * _Reviewers_ **review** the deliverable.
-      * Check for violations of our standards for code clarity and data integrity (production deliverables).
-      * Check for clear errors or reasons reproducibility will fail (all deliverables.)
-      * _Reviewers_ **approve** the pull when all pull threads are resolved.
-    * _Assignees_ **close** the pull.
-      * **Squash-merge** the issue branch back to the `main` branch (production deliverables).
-      * **Delete** the issue branch (all deliverables).
-      * **Comment** in the original issue summarizing what is accomplished and including a stable link to the latest version of the deliverable.
+* **Open** a _pull request_ when the goals of the _issue_ are completed.
+  * **Assign** one or more _reviewers_.
+  * **Assign** one or more _assignees_.
+    * These are usually the original _assignees_ on the _issue_.
+  * _Reviewers_ **review** the deliverable.
+    * Check for violations of our standards for code clarity and data integrity (production deliverables).
+    * Check for clear errors or reasons reproducibility will fail (all deliverables.)
+    * _Reviewers_ **approve** the pull when all pull threads are resolved.
+  * _Assignees_ **close** the pull.
+    * **Squash-merge** the issue branch back to the `main` branch (production deliverables).
+    * **Delete** the issue branch (all deliverables).
+    * **Comment** in the original issue summarizing what is accomplished and including a stable link to the latest version of the deliverable.
 * **Prioritize** work in the order older pull requests > newer pull requests > older issues > newer issues.
   * Age is defined by github numbering.
