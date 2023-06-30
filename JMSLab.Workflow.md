@@ -23,7 +23,10 @@ Our workflow is based on [Github flow](https://docs.github.com/en/get-started/qu
   * _Assignees_ **close** the pull.
     * **Squash-merge** the issue branch back to the `main` branch (production deliverables).
     * **Delete** the issue branch (all deliverables).
-    * **Comment** in the original issue summarizing what is accomplished and including [permanent links](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) to the latest version of the deliverable (all deliverables), the issue subfolder (ephemeral deliverables), and the latest version of the issue branch prior to merging (all deliverables).
+    * **Comment** in the original issue summarizing what is accomplished and including [permanent links](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files) to:
+      * the latest version of the deliverable (all deliverables)
+      * the issue subfolder (ephemeral deliverables)
+      * the latest version of the issue branch prior to merging (all deliverables).
     * **Link** to the summary comment in the pull request.
 * **Prioritize** work in the order older pull requests > newer pull requests > older issues > newer issues.
   * Age is defined by github numbering.
