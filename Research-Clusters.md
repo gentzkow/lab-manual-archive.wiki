@@ -72,7 +72,8 @@ To install `miniconda` on Sherlock:
 - Copy the [web address](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh) for the installation code script to your local computer. The suffix for this web address should be `.sh`.
 - On Sherlock: navigate to your `$HOME` user repository (you can simply run the `cd` command in terminal to do so).
 - Load the `curl` module with `module spider curl`, and ensure it is up to date by specifying `ml curl <latest version>`.
-- Input the command `curl -O <source file link>`, where `"<source file link>"` refers to the installation file scripts pulled on your local computer. Follow the prompts in the `.sh` file.
+- Input the command `curl -O <source file link>`, where `"<source file link>"` refers to the installation file scripts pulled on your local computer. 
+- Request a development node with the command `sdev -m 16G` and execute the shell script with `bash <Miniconda3-latest-Linux-x86_64.sh>`. Follow the prompts in the `.sh` file.
 
 _Note_: You will only need to install `miniconda` once, but you will need to intialize a new `conda` environment (following the standard procedure in `template`) whenever you hope to submit a new job.
 
