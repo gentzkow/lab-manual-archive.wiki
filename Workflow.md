@@ -12,6 +12,7 @@ Our workflow is based on [Github flow](https://docs.github.com/en/get-started/qu
     * you have completed a discrete chunk of work
     * you have devoted at least one day of work to the _issue_ since the last update
     * you have not worked on the _issue_ for at least 5 business days since the last update
+    * you have a substantive interaction about the issue outside of github (e.g., in a meeting)
 * **Open** a _pull request_ when the goals of the _issue_ are completed.
   * **Assign** one or more _reviewers_.
   * **Assign** one or more _assignees_.
