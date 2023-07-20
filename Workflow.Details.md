@@ -50,6 +50,16 @@ When asking for feedback on results, please take some time to confirm the result
 When referencing other comments, issues or repositories please include a link and issue number. When referencing a file, directory, or other object, please include a [permanent URL](https://help.github.com/articles/getting-permanent-links-to-files/).
 
 
+
+
+## Commit
+
+Each commit should have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
+
+Crafting good commit messages is crucial to the history of work on a project being clear and readable. Commit messages should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better).  Commit messages should be written in sentence case, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
+
+Any commit to `main`, that is merged to `main`, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `scons` or `make.py`). 
+
 ## Summary
 
 When an issue is complete, you should post a final summary comment. All completed issues must have one and only one summary comment. If changes made after the summary is written, you should edit the summary comment in place rather than creating a new one. To make the summary comment easy to find, please try to avoid commenting on an issue after it has been summarized.
@@ -68,18 +78,6 @@ The deliverable should be self-contained. It should usually begin with a concise
 The deliverable should contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
 
 
-
-
-
-## Commit
-
-All commits related to an issue should be made to the issue branch(es).
-
-Every commit should have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
-
-Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
-
-Any commit to `main`, that is merged to `main`, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `make.py`). 
 
 ## Pull Request
 
