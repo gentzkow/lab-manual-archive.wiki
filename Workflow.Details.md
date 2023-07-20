@@ -63,6 +63,8 @@ The title of the pull request should be `PR for #X: original_issue_title` where 
 
 If the work in the issue affects the main paper draft, the pull should include a PDF diff comparing the draft before vs. after the work in the issue.
 
+A pull request is not required if changes will not be merged to `main`.
+
 ## Pull Review
 
 The description / first comment of the pull request should provide instructions that define the scope of the review along with any information the reviewer will need to execute it efficiently.
