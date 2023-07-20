@@ -1,6 +1,4 @@
-We manage our work using [Github issues](https://guides.github.com/features/issues/). This allows us to organize and track what is happening on a project, and also provides a durable, replicable record of the work for future reference.
-
-Every issue has a reporter (the person who created it) and should have one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
+[Github issues](https://guides.github.com/features/issues/) allow us to organize and track what is happening on a project, and also provide a durable, replicable record of the work for future reference.
 
 ## Scope
 
@@ -15,16 +13,6 @@ If work stops on an issue for any reason and is not expected to resume soon, the
 ## Title
 
 The issue title should be descriptive enough that somebody looking back at it later will be able to understand what the purpose of the issue was and how it fits into the larger context. It should use the imperative mood, and not end in a period ("Revise main figure") not ("main figure.").  [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good Git commit message; the same principles apply to good issue titles as well.
-
-Good titles: 
-* Revise abstract 
-* Add 2016 data to main robustness figure 
-* Run bootstrap for IV regressions 
-
-Bad titles:
-* abstract 
-* Robustness 
-* Incorrect inputs causing error. 
 
 ## Description
 
@@ -53,13 +41,15 @@ Redoing everything on Sherlock including the subsampling. Remember we want alpha
 
 Comments in Github issue threads are the main way we communicate about our work. 
 
-You can add comments to the thread in a browser or by replying to a notification email about the issue. When commenting by email reply, remember to *delete the quoted text of the email thread below your actual reply*. Otherwise, this will add duplicate text to the comment thread and make it hard to read.
+The assignee can add additional comments beyond those required in our workflow.
 
-You (the assignee) should post comments regularly summarizing progress. The comment threads are your real estate and you are free to include updates as often as you find useful. Preliminary output, "notes to self," etc. are fine. No issue should be left for more than two weeks without a comment updating the status, even if the comment only says: "Have not done any work on this issue in the last week".
+When asking a question, please be specific about the input you require in order to continue, e.g.
 
-If you have a question that requires input or attention from another lab member, you should write a comment, including an '@' reference, that makes clear exactly what input is needed. E.g., '@gentzkow, Where would you like me to store the data files?' Users should keep email notifications for '@' references turned on. Anyone who is not the assignee of an issue will assume by default that comments not @-referencing them do not require their attention.
+> @gentzkow, Where would you like me to store the data files?
 
-It is up to the you to judge the optimal time to request feedback from the reporter (or PIs on the project, etc.). You should usually not send results until you have spent some time making sure they are correct and make sense. When you do request feedback, you should provide a clear and concise summary making clear the situation and exactly what input you need. At the same time, you should not feel shy about requesting feedback when you are confident it will be efficient and valuable.
+Users should keep email notifications for '@' references turned on. Anyone who is not the assignee of an issue will assume by default that comments not @-referencing them do not require their attention.
+
+When asking for feedback on results, please take some time to confirm the results are correct and make sense.
 
 If you have an important interaction about an issue outside of GitHub -- in person, over video chat, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached. 
 
