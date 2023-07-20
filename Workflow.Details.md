@@ -57,23 +57,6 @@ Crafting good commit messages is crucial to the history of work on a project bei
 
 Any commit to `main`, that is merged to `main`, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `scons` or `make.py`). 
 
-## Summary
-
-When an issue is complete, you should post a final summary comment. All completed issues must have one and only one summary comment. If changes made after the summary is written, you should edit the summary comment in place rather than creating a new one. To make the summary comment easy to find, please try to avoid commenting on an issue after it has been summarized.
-
-The summary comment should begin with **Summary**. It should briefly recap what the issue accomplished. It should either contain or link to the deliverable.
-
-## Deliverable
-
-The form of the deliverable may be any combination of:
-  - Content added to the draft, slides, etc. in the repository
-  - A PDF or markdown file
-  - A summary in the final comment in the issue thread
-
-The deliverable should be self-contained. It should usually begin with a concise summary of the issue goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
-
-The deliverable should contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
-
 
 
 ## Pull Request
@@ -111,6 +94,25 @@ All peer review comments should be made on the pull request itself, not on the o
 When peer review is complete, the output is finalized, and issue-specific content like the `/issue/` subdirectory has been deleted, the issue branch should be merged back to `master` using a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/). You can normally perform this merge automatically from the pull request page on Github.
 
 Once the merge is complete, you should delete the issue branch. 
+
+
+## Summary
+
+When an issue is complete, you should post a final summary comment. All completed issues must have one and only one summary comment. If changes made after the summary is written, you should edit the summary comment in place rather than creating a new one. To make the summary comment easy to find, please try to avoid commenting on an issue after it has been summarized.
+
+The summary comment should begin with **Summary**. It should briefly recap what the issue accomplished. It should either contain or link to the deliverable.
+
+## Deliverable
+
+The form of the deliverable may be any combination of:
+  - Content added to the draft, slides, etc. in the repository
+  - A PDF or markdown file
+  - A summary in the final comment in the issue thread
+
+The deliverable should be self-contained. It should usually begin with a concise summary of the issue goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
+
+The deliverable should contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
+
 
 ## Exceptions to Standard Workflow
 
