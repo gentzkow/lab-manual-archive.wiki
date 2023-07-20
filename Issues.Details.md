@@ -50,11 +50,13 @@ When asking for feedback on results, please take some time to confirm the result
 When referencing other comments, issues or repositories please include a link and issue number. When referencing a file, directory, or other object, please include a [permanent URL](https://help.github.com/articles/getting-permanent-links-to-files/).
 
 
-## Summary and Deliverable
+## Summary
 
 When an issue is complete, you should post a final summary comment and then close it. All closed issues must have one and only one summary comment. If changes made after the summary is written, you should edit the summary comment in place rather than creating a new one.
 
 The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft). 
+
+## Deliverable
 
 The form of the deliverable may be any combination of:
   - Content added to the draft, slides, etc. in the repository
