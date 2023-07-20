@@ -57,44 +57,25 @@ Crafting good commit messages is crucial to the history of work on a project bei
 
 Any commit to `main`, that is merged to `main`, or that defines an issue deliverable should follow a complete run of the relevant modules / directories' build scripts (e.g., `scons` or `make.py`). 
 
-
-
 ## Pull Request
-
-When work on an issue is complete, the assignee should create a pull request by selecting the issue branch on the `code`tab of the repository's Github page then clicking `New Pull Request`. 
 
 The title of the pull request should be `PR for #X: original_issue_title` where `X` is the Github issue number (e.g., "PR for #123: Update appendix figures").
 
-The description / first comment of the pull request should begin with a line that says `Closes #X` where `X` is the number the Github issue number (e.g., "Closes #123"). This will close the original Github issue and create a link in that issue to the pull request. Subsequent lines of the description can be used to provide instructions (if any) to the peer reviewer.
-
-The pull request should be assigned to the assignee of the original issue.
-
 If the work in the issue affects the main paper draft, the pull should include a PDF diff comparing the draft before vs. after the work in the issue.
 
-When the pull request is merged, you should delete the corresponding issue branch.
+## Pull Review
 
-## Peer Review
+The description / first comment of the pull request should provide instructions that define the scope of the review along with any information the reviewer will need to execute it efficiently.
 
-If an issue requires [peer review](XX), the assignee should assign the reviewer(s) in the pull request. In this case the description / first comment of the pull request should provide instructions that define the scope of the peer review along with any information the reviewer will need to execute it efficiently.
+Any issue that involves substantial changes to code should be reviewed by at least one other lab member, typically an RA.
 
-Any issue that involves substantial changes to code should be peer reviewed by at least one other lab member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the issue for peer review.
-
-The job of the peer reviewer is to verify that:
-   *  The deliverable is clear, complete, and conforms to the standards [here](https://github.com/gentzkow/ra-manual/wiki/Issues#deliverable)
+The job of the reviewer is to verify that:
+   *  The deliverable is clear, complete, and conforms to the standards [here](https://github.com/gentzkow/ra-manual/wiki/Workflow.Details#deliverable)
    *  Files committed to the repository conform to our organizational and code style rules 
    *  Empirical and theoretical results are clear and appear correct
    *  Saved data meet our [integrity criteria](https://github.com/gslab-econ/lab-manual/wiki/Data#checking-data-integrity)
 
-It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review. When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
-
-All peer review comments should be made on the pull request itself, not on the original issue. Revision to the code and other files in the repository as part of the peer review process shall be made in the original issue branch (`issueXXX_description`). The pull request will automatically track changes made in the branch.
-
-## Merge
-
-When peer review is complete, the output is finalized, and issue-specific content like the `/issue/` subdirectory has been deleted, the issue branch should be merged back to `master` using a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/). You can normally perform this merge automatically from the pull request page on Github.
-
-Once the merge is complete, you should delete the issue branch. 
-
+It is not typically the job of the reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the review. When requesting review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
 
 ## Summary
 
@@ -112,17 +93,3 @@ The form of the deliverable may be any combination of:
 The deliverable should be self-contained. It should usually begin with a concise summary of the issue goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
 
 The deliverable should contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
-
-
-## Exceptions to Standard Workflow
-
-**No issue branch:** It is permissible to skip the step of creating an issue branch and commit changes directly to `master` when all of the following are true:
-- The issue is small in scope and will involve no more than a few commits
-- No one else is likely to be working on the same content at the same time
-- All commits follow complete runs of relevant build scripts (e.g., `make.py`)
-
-Separately, for some projects / repositories we may decide to use a simplified workflow where we commit everything to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
-
-**No pull request:** It is permissible to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
-
-**No peer review:** It is permissible to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
