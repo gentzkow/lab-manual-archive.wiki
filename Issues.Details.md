@@ -18,8 +18,6 @@ The issue title should be descriptive enough that somebody looking back at it la
 
 The issue description should state the goals of the issue clearly. Like the title, it should usually be written in imperative mode. The description should be precise enough that a third party can judge whether the issue was completed or not. It should include enough explanation and context that someone who is not intimately familiar with the other work going on at that moment can understand it clearly -- remember that we will often be returning to these issues many months or even years later and trying to understand what was going on. If an issue relates directly to one or more other issues, this should be stated in the description with a link to the other isssue(s) (e.g., "Follow-up to #5").
 
-The same principles regarding hyperlinks, @-references, etc. in the discussion of [comments](https://github.com/gentzkow/ra-manual/wiki/Issues#comments) below apply to issue descriptions as well.
-
 Good description:
 ```
 Following #22, re-run the anlaysis on the Sherlock cluster to see if that improves performance.
@@ -39,9 +37,7 @@ Redoing everything on Sherlock including the subsampling. Remember we want alpha
 
 ## Comments
 
-Comments in Github issue threads are the main way we communicate about our work. 
-
-The assignee can add additional comments beyond those required in our workflow.
+Comments in Github issue threads are the main way we communicate about our work. Our [workflow](https://github.com/gslab-econ/lab-manual/wiki/Workflow) outlines when to comment, but the assignee can feel free to add more comments (e.g. "note to self") as desired.
 
 When asking a question, please be specific about the input you require in order to continue, e.g.
 
@@ -51,11 +47,7 @@ Users should keep email notifications for '@' references turned on. Anyone who i
 
 When asking for feedback on results, please take some time to confirm the results are correct and make sense.
 
-If you have an important interaction about an issue outside of GitHub -- in person, over video chat, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached. 
-
-Issues are referenced by their Github issue number (e.g., "#5") when it is clear from context what repository the issue is in, or by the name of the repository plus the issue number (e.g., "news_trends #5") when it is not. Any reference to a Github issue in a comment thread, email, etc. should be hyperlinked to the issue itself. Note that Github does this automatically if you type "#" followed by a number in a Github issue thread.
-
-Any reference to a file, directory, paper, or webpage should be hyperlinked to a permanent URL. [This page](https://help.github.com/articles/getting-permanent-links-to-files/) has instructions for getting permanent URLs for files in Github repositories. Links to Dropbox files and directories can be copied from the web or desktop client.
+When referencing other comments, issues or repositories please include a link and issue number. When referencing a file, directory, or other object, please include a [permanent URL](https://help.github.com/articles/getting-permanent-links-to-files/).
 
 
 ## Deliverable
