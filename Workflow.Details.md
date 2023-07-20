@@ -49,10 +49,7 @@ When asking for feedback on results, please take some time to confirm the result
 
 When referencing other comments, issues or repositories please include a link and issue number. When referencing a file, directory, or other object, please include a [permanent URL](https://help.github.com/articles/getting-permanent-links-to-files/).
 
-
-
-
-## Commit
+## Commits
 
 Each commit should have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
 
