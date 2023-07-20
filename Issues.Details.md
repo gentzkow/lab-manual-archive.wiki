@@ -50,41 +50,17 @@ When asking for feedback on results, please take some time to confirm the result
 When referencing other comments, issues or repositories please include a link and issue number. When referencing a file, directory, or other object, please include a [permanent URL](https://help.github.com/articles/getting-permanent-links-to-files/).
 
 
-## Deliverable
-
-*Every issue must conclude with a reproducible deliverable*
-
-It is up to you (the assignee) to judge when the objectives in the task description plus any issues that have come up in the comment stream have been resolved. As a rule, you do not need to request confirmation of this from the reporter (or PIs on the project).
-
-Each task should have a final deliverable containing all relevant results. The form of the deliverable may be any combination of:
-  - Content added to the draft, slides, etc. in the repository
-  - A PDF or markdown file
-  - A summary in the final comment in the issue thread
-
-The deliverable must be self-contained. It should usually begin with a concise summary of the task goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
-
-The deliverable must contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
-
-
-## `/issue/` Subdirectory
-
-By default, we produce PDF / markdown deliverables inside the repository following the same rules we use to produce papers, slides, etc. Code and documents that are specific to the issue and that we will not want to carry forward in the repository after the issue is complete can be created in the issue [branch](https://github.com/gentzkow/ra-manual/wiki/Workflow#branch) and then deleted before merging back to master. Such files are normally placed in a separate subdirectory called `/issue/` at the top level of the repository. [Permanent links](https://help.github.com/articles/getting-permanent-links-to-files/) to deliverables in the `/issue/` subdirectory will continue to work even after the directory is deleted.
-
-The `/issue/` subdirectory should be deleted once peer review is complete and should not be merged back to master.
-
-
-## Closing an Issue
+## Summary and Deliverable
 
 When an issue is complete, you should post a final summary comment and then close it. All closed issues must have one and only one summary comment. If changes made after the issue is closed (e.g., during peer review) require changes, you should edit the summary comment in place rather than creating a new one.
 
 The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft). 
 
-At this point you will also normally open a [pull request](https://github.com/gentzkow/ra-manual/wiki/Workflow#pull-request) to peer review the issue and merge the issue branch back to master.
+The form of the deliverable may be any combination of:
+  - Content added to the draft, slides, etc. in the repository
+  - A PDF or markdown file
+  - A summary in the final comment in the issue thread
 
+The deliverable must be self-contained. It should usually begin with a concise summary of the issue goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
 
-##  Prioritizing work
-
-By default, peer review takes priority over all open tasks, open tasks created earlier should take priority over tasks created later. In some cases we may give explicit instructions that override these defaults. If you are ever unsure about prioritization you should ask.
-
-All such rules are just a guideline. Using your time productively takes precedent over the priority ordering of tasks.
-      
+The deliverable must contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
