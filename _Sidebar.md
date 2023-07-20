@@ -1,8 +1,7 @@
 ### Lab Manual
 * [Setup](https://github.com/gentzkow/ra-manual/wiki/Setup)
 * [Workflow](https://github.com/gentzkow/ra-manual/wiki/Workflow)
-  * [Issue Details](https://github.com/gentzkow/ra-manual/wiki/Issues.Details)
-  * [Workflow Details](https://github.com/gentzkow/ra-manual/wiki/Workflow.Details)
+  * [Details](https://github.com/gentzkow/ra-manual/wiki/Workflow.Details)
 * [Code](https://github.com/gentzkow/ra-manual/wiki/Code)
 * [Data](https://github.com/gentzkow/ra-manual/wiki/Data)
 * [Papers & Slides](https://github.com/gentzkow/ra-manual/wiki/Papers-&-Slides)
