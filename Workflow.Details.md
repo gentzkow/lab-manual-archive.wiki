@@ -1,18 +1,8 @@
-By default, we follow the [Github Flow](https://guides.github.com/introduction/flow/) workflow model. All work on an issue happens in a separate repository *branch*. When work is done, the assignee issues a *pull request* which may include a request for peer review. Once review (if any) is complete, the changes are *merged* back to the master branch and the final comment / deliverable are posted.
-
-In some cases we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/gslab-econ/lab-manual/wiki/Workflow#exceptions-to-standard-workflow) section below.
-
-## Branch
-
-The assignee should create a [linked issue branch](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue). Usually github's default branch name is fine, but we can deviate from it if it's not sufficiently descriptive.
-
-For complex issues, additional branches can be made off of the main issue branch. These should be named `main-issue-branch-name/sub-branch-description` (e.g., `123-update-appx-figures/refactor`) These sub-issue branches should be merged into the main issue branch before the main issue branch is merged back to the master branch.
-
 ## Commit
 
 All commits related to an issue should be made to the issue branch(es).
 
-Every commit must have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
+Every commit should have a commit message whose first line has the form `#X Description of commit` where `X` is the Github issue number (e.g., "#123 Add first appendix figure").
 
 Crafting good commit messages is crucial to the history of work on a project being clear and readable. They should describe the purpose of the commit, and not be redundant with what Git is already recording ("Update code" or "Modify slides.lyx" are redundant; "Refactor estimate() function" and "Add robustness figure to slides" are better). They should be written in sentence caps, use the imperative mood, and not end in a period ("#123 Revise abstract") not ("#123 abstract."). [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good commit message.
 
