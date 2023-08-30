@@ -28,4 +28,3 @@
     - [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Dropbox)
 * Allcott-Gentzkow Lab Notes
     - [Meeting Notes](https://github.com/gentzkow/ra-manual/wiki/Meeting-Notes)
-* [JMSLab Notes](https://github.com/gslab-econ/ra-manual/wiki/JMSLab-Notes)
