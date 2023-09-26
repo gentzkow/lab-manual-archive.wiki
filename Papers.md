@@ -27,3 +27,5 @@ For style questions not explicitly addressed here, we will follow the AER. For t
   *  The “references” section of the online appendix should include only those references cited in the online appendix but *not* cited in the body of the paper.
 
   *  Mathematical symbols and equations introduced mid-sentence should not be introduced with commas (e.g., "We define an indicator for treatment d_i ...", not "We define an indicator for treatment, d_i, ...").
+
+  *  We impose a thousands-separator comma rule for any numerics reported. Any numbers greater than 999 should include a comma separating the thousands digits from other digits (i.e., "12,345" not "12345").
