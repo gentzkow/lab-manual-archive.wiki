@@ -8,7 +8,7 @@ To facilitate reproducibility, figures and tables should always be generated pro
 Frequently, it is necessary to include values derived from calculations in the text of a document. For example, we may wish to reference a coefficient from a regression specification. To facilitate reproducibility and avoid text from becoming outdated, it is recommended to include values programatically. Below, we detail methods for doing so.
 
 ### Creating scalars 
-Using a program of your choice (e.g., R), generate file `scalars.tex` containing the scalars formatted as new TeX command, as illustrated below. The new command should be named after the scalar (e.g. `scalarnamemath` and `scalarnametext`). The command should output the scalar value. Note that LaTeX places restrictions on how [new commands](https://en.wikibooks.org/wiki/LaTeX/Macros#New_commands) may be named.
+Using a program of your choice (e.g., R), generate the file `scalars.tex` containing the scalars formatted as new TeX command, as illustrated below. The new command should be named after the scalar (e.g. `scalarnamemath` and `scalarnametext`). The command should output the scalar value. Note that LaTeX places restrictions on how [new commands](https://en.wikibooks.org/wiki/LaTeX/Macros#New_commands) may be named.
 
 ```tex
 \newcommand{scalarnamemath}{value} % this command displays your scalar value in math mode
