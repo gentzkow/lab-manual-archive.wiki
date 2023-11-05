@@ -11,6 +11,7 @@
 ### Appendices
 * [Practice Task](https://github.com/gslab-econ/ra-manual/wiki/Practice-Task)
 * [Autofilling Values](https://github.com/gentzkow/ra-manual/wiki/Autofilling-Values)
+* [Overleaf Workflow](https://github.com/gslab-econ/lab-manual/wiki/Overleaf-Workflow)
 * [IT Support](https://github.com/gentzkow/ra-manual/wiki/IT-Support)
 * [Research Clusters](https://github.com/gentzkow/ra-manual/wiki/Research-Clusters)
 * [Legacy Tools](https://github.com/gentzkow/ra-manual/wiki/Legacy-Tools)
