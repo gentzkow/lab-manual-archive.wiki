@@ -15,3 +15,4 @@ Each plot should be exported in both PDF and PNG format. The PDF version is used
 ## Appendices
 * [Paper Style Guide](https://github.com/gentzkow/ra-manual/wiki/Papers)
 * [Autofilling Values in Papers](https://github.com/gslab-econ/ra-manual/wiki/Autofilling-Values)
+* [Overleaf Workflow](https://github.com/gslab-econ/lab-manual/wiki/Overleaf-Workflow)
